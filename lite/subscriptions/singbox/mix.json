@@ -105,14 +105,14 @@
             "type": "selector",
             "outbounds": [
                 "URL-TEST",
-                "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 50"
+                "🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 50"
             ]
         },
         {
             "tag": "URL-TEST",
             "type": "urltest",
             "outbounds": [
-                "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 50"
+                "🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 50"
             ],
             "url": "https://www.gstatic.com/generate_204",
             "interval": "3m",
@@ -135,27 +135,25 @@
             "type": "dns"
         },
         {
-            "tag": "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 50",
+            "tag": "🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 50",
             "type": "vless",
-            "server": "104.21.62.113",
-            "server_port": 8443,
-            "uuid": "cbfdab46-e183-4cc3-bab9-df954c8c601e",
-            "flow": "",
+            "server": "213.183.61.3",
+            "server_port": 443,
+            "uuid": "5c9c01b2-91dd-44d9-90de-318e9c94308d",
+            "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "cdn.memegift.ir",
+                "server_name": "addons.mozilla.org",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "chrome"
-                }
-            },
-            "transport": {
-                "type": "ws",
-                "path": "/vless-ws",
-                "headers": {
-                    "Host": "cdn.memegift.ir"
+                    "fingerprint": "edge"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "fRlMN6pm9Lh15w9jRZAmTWlScyx2bzTDu00D8UFKUio",
+                    "short_id": "ba4f3f60"
                 }
             }
         }
