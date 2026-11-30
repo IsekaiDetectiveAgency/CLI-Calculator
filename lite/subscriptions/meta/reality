@@ -17,7 +17,7 @@ dns:
   nameserver: [8.8.4.4, 1.0.0.1, "https://1.0.0.1/dns-query"]
 
 proxies:
-  - {"name":"🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 50","type":"vless","server":"213.183.61.3","port":443,"uuid":"5c9c01b2-91dd-44d9-90de-318e9c94308d","tls":true,"network":"tcp","client-fingerprint":"edge","udp":true,"servername":"addons.mozilla.org","flow":"xtls-rprx-vision","reality-opts":{"public-key":"fRlMN6pm9Lh15w9jRZAmTWlScyx2bzTDu00D8UFKUio","short-id":"ba4f3f60"}}
+  - {"name":"🇵🇱 PL | 🟢 | vless | @NamiraConfigs | 55","type":"vless","server":"poland.mmdaqaorg.xyz","port":2052,"uuid":"f8c7f023-a83a-477d-8370-bc1fe1028cf1","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"microsoft.com","reality-opts":{"public-key":"4sRhxjIQidAwf3o25JROTc47G4NIrrLXyRsCxdPsYl0","short-id":"8d1501"}}
 
 rule-providers:
   ir_domains:
@@ -48,19 +48,19 @@ proxy-groups:
     interval: 300
     tolerance: 50 
     proxies:
-      - '🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 50'
+      - '🇵🇱 PL | 🟢 | vless | @NamiraConfigs | 55'
 
   - name: 📉 Fallback
     type: fallback
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies:
-      - '🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 50'
+      - '🇵🇱 PL | 🟢 | vless | @NamiraConfigs | 55'
       
   - name: All-Proxies
     type: select
     proxies:
-      - '🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 50'
+      - '🇵🇱 PL | 🟢 | vless | @NamiraConfigs | 55'
 
 rules:
   - IP-CIDR,127.0.0.1/32,DIRECT,no-resolve

@@ -105,14 +105,14 @@
             "type": "selector",
             "outbounds": [
                 "URL-TEST",
-                "🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 49"
+                "🇵🇱 PL | 🟢 | vless | @NamiraConfigs | 55"
             ]
         },
         {
             "tag": "URL-TEST",
             "type": "urltest",
             "outbounds": [
-                "🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 49"
+                "🇵🇱 PL | 🟢 | vless | @NamiraConfigs | 55"
             ],
             "url": "https://www.gstatic.com/generate_204",
             "interval": "3m",
@@ -135,25 +135,25 @@
             "type": "dns"
         },
         {
-            "tag": "🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 49",
+            "tag": "🇵🇱 PL | 🟢 | vless | @NamiraConfigs | 55",
             "type": "vless",
-            "server": "nl3ww.sublinkplas.ir",
-            "server_port": 12190,
-            "uuid": "b28e9267-bb15-4e09-b126-a49aad8a52a2",
+            "server": "poland.mmdaqaorg.xyz",
+            "server_port": 2052,
+            "uuid": "f8c7f023-a83a-477d-8370-bc1fe1028cf1",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "delivery.mp.microsoft.com",
+                "server_name": "microsoft.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "firefox"
+                    "fingerprint": "chrome"
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "33hVTwP-1rQYG0F92oXJ-o1zPo4Cc8n2Uml_i9tv6XM",
-                    "short_id": "aa74a7a98e86f2ed"
+                    "public_key": "4sRhxjIQidAwf3o25JROTc47G4NIrrLXyRsCxdPsYl0",
+                    "short_id": "8d1501"
                 }
             }
         }
