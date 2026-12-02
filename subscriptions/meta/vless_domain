@@ -17,7 +17,8 @@ dns:
   nameserver: [8.8.4.4, 1.0.0.1, "https://1.0.0.1/dns-query"]
 
 proxies:
-  - {"name":"🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 47","type":"vless","server":"data4.inboxlv.app","port":443,"uuid":"e3b4183a-a631-4afa-ba34-e092ed662b6c","tls":true,"network":"tcp","client-fingerprint":"firefox","udp":true,"servername":"data4.inboxlv.app","flow":"xtls-rprx-vision","reality-opts":{"public-key":"12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM"}}
+  - {"name":"🇺🇸 US | 🟢 | vless | @NamiraConfigs | 49","type":"vless","server":"coughed-gongs.freevideochats.org","port":443,"uuid":"1afb3cdb-046a-42f4-8996-530803920125","tls":true,"network":"xhttp","client-fingerprint":"chrome","udp":true,"servername":"worldoftanks.com","reality-opts":{"public-key":"iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM"}}
+  - {"name":"🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 50","type":"vless","server":"panel.jeprost.ir","port":2083,"uuid":"b98cfc0a-4ca5-41e3-b777-884394ce116b","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"www.samsung.com","reality-opts":{"public-key":"llKlcNb9vVsBclt6U2Q9hhTln9jYZGuqW9-fM3s7yX8","short-id":"aa1d1ed72c"}}
 
 rule-providers:
   ir_domains:
@@ -48,19 +49,22 @@ proxy-groups:
     interval: 300
     tolerance: 50 
     proxies:
-      - '🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 47'
+      - '🇺🇸 US | 🟢 | vless | @NamiraConfigs | 49'
+      - '🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 50'
 
   - name: 📉 Fallback
     type: fallback
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies:
-      - '🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 47'
+      - '🇺🇸 US | 🟢 | vless | @NamiraConfigs | 49'
+      - '🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 50'
       
   - name: All-Proxies
     type: select
     proxies:
-      - '🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 47'
+      - '🇺🇸 US | 🟢 | vless | @NamiraConfigs | 49'
+      - '🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 50'
 
 rules:
   - IP-CIDR,127.0.0.1/32,DIRECT,no-resolve

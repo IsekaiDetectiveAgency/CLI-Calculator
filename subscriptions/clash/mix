@@ -17,8 +17,7 @@ dns:
   nameserver: [8.8.4.4, 1.0.0.1, "https://1.0.0.1/dns-query"]
 
 proxies:
-  - {"name":"🇫🇷 FR | 🟢 | trojan | @NamiraConfigs | 45","type":"trojan","server":"panel.jeprost.ir","port":2097,"password":"25173d40500e4c49aa40260c7ec701ee","skip-cert-verify":false}
-  - {"name":"🇫🇷 FR | 🟢 | trojan | @NamiraConfigs | 46","type":"trojan","server":"panel.jeprost.ir","port":2097,"password":"c0289c8dd32d48538ded645cefa955a0","skip-cert-verify":false}
+
 
 rule-providers:
   ir_domains:
@@ -49,22 +48,19 @@ proxy-groups:
     interval: 300
     tolerance: 50 
     proxies:
-      - '🇫🇷 FR | 🟢 | trojan | @NamiraConfigs | 45'
-      - '🇫🇷 FR | 🟢 | trojan | @NamiraConfigs | 46'
+
 
   - name: 📉 Fallback
     type: fallback
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies:
-      - '🇫🇷 FR | 🟢 | trojan | @NamiraConfigs | 45'
-      - '🇫🇷 FR | 🟢 | trojan | @NamiraConfigs | 46'
+
       
   - name: All-Proxies
     type: select
     proxies:
-      - '🇫🇷 FR | 🟢 | trojan | @NamiraConfigs | 45'
-      - '🇫🇷 FR | 🟢 | trojan | @NamiraConfigs | 46'
+
 
 rules:
   - IP-CIDR,127.0.0.1/32,DIRECT,no-resolve

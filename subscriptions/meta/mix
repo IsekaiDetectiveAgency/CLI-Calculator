@@ -17,11 +17,10 @@ dns:
   nameserver: [8.8.4.4, 1.0.0.1, "https://1.0.0.1/dns-query"]
 
 proxies:
-  - {"name":"🇫🇷 FR | 🟢 | trojan | @NamiraConfigs | 45","type":"trojan","server":"panel.jeprost.ir","port":2097,"password":"25173d40500e4c49aa40260c7ec701ee","skip-cert-verify":false}
-  - {"name":"🇫🇷 FR | 🟢 | trojan | @NamiraConfigs | 46","type":"trojan","server":"panel.jeprost.ir","port":2097,"password":"c0289c8dd32d48538ded645cefa955a0","skip-cert-verify":false}
-  - {"name":"🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 47","type":"vless","server":"data4.inboxlv.app","port":443,"uuid":"e3b4183a-a631-4afa-ba34-e092ed662b6c","tls":true,"network":"tcp","client-fingerprint":"firefox","udp":true,"servername":"data4.inboxlv.app","flow":"xtls-rprx-vision","reality-opts":{"public-key":"12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM"}}
-  - {"name":"🇺🇸 US | 🟢 | vless | @NamiraConfigs | 48","type":"vless","server":"188.114.98.0","port":443,"uuid":"81c91c05-179f-4b87-95ca-3306677fb310","tls":true,"network":"ws","client-fingerprint":"chrome","udp":true,"servername":"g-it-2.r3vgawew123fg.pics","ws-opts":{"path":"/","headers":{"Host":"g-it-2.r3vgawew123fg.pics"}}}
-  - {"name":"🇺🇸 US | 🟢 | vless | @NamiraConfigs | 49","type":"vless","server":"153.52.155.139","port":8459,"uuid":"1466443a-f581-4df6-869b-8c6b4e07cff0","tls":true,"network":"tcp","client-fingerprint":"firefox","udp":true,"servername":"nl-edge.airlinesvpn.com","flow":"xtls-rprx-vision","reality-opts":{"public-key":"mTSn98b4yZG3im3ITn-kNLPbT8ljc9ILvAqiT4jyKXk","short-id":"0f0e381ec0c4690d"}}
+  - {"name":"🇺🇸 US | 🟢 | vless | @NamiraConfigs | 49","type":"vless","server":"coughed-gongs.freevideochats.org","port":443,"uuid":"1afb3cdb-046a-42f4-8996-530803920125","tls":true,"network":"xhttp","client-fingerprint":"chrome","udp":true,"servername":"worldoftanks.com","reality-opts":{"public-key":"iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM"}}
+  - {"name":"🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 50","type":"vless","server":"panel.jeprost.ir","port":2083,"uuid":"b98cfc0a-4ca5-41e3-b777-884394ce116b","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"www.samsung.com","reality-opts":{"public-key":"llKlcNb9vVsBclt6U2Q9hhTln9jYZGuqW9-fM3s7yX8","short-id":"aa1d1ed72c"}}
+  - {"name":"🇪🇪 EE | 🟢 | vless | @NamiraConfigs | 51","type":"vless","server":"141.0.187.7","port":11443,"uuid":"df198807-16c0-4ad9-b6e5-db6e97f42b03","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"141.0.187.6","flow":"xtls-rprx-vision","reality-opts":{"public-key":"945vNebBQgPKkgABK0nHHRh35q3gVrmaUbShAVBRSWg","short-id":"21bb339df984afbd"}}
+  - {"name":"🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 52","type":"vless","server":"179.254.166.8","port":443,"uuid":"ae63fc82-33cf-4e57-abf1-431067ee54ff","tls":true,"network":"grpc","client-fingerprint":"chrome","udp":true,"servername":"rankbackoff.cleanfoodshop.org","grpc-opts":{"grpc-service-name":"/grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/"}}
 
 rule-providers:
   ir_domains:
@@ -52,31 +51,28 @@ proxy-groups:
     interval: 300
     tolerance: 50 
     proxies:
-      - '🇫🇷 FR | 🟢 | trojan | @NamiraConfigs | 45'
-      - '🇫🇷 FR | 🟢 | trojan | @NamiraConfigs | 46'
-      - '🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 47'
-      - '🇺🇸 US | 🟢 | vless | @NamiraConfigs | 48'
       - '🇺🇸 US | 🟢 | vless | @NamiraConfigs | 49'
+      - '🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 50'
+      - '🇪🇪 EE | 🟢 | vless | @NamiraConfigs | 51'
+      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 52'
 
   - name: 📉 Fallback
     type: fallback
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies:
-      - '🇫🇷 FR | 🟢 | trojan | @NamiraConfigs | 45'
-      - '🇫🇷 FR | 🟢 | trojan | @NamiraConfigs | 46'
-      - '🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 47'
-      - '🇺🇸 US | 🟢 | vless | @NamiraConfigs | 48'
       - '🇺🇸 US | 🟢 | vless | @NamiraConfigs | 49'
+      - '🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 50'
+      - '🇪🇪 EE | 🟢 | vless | @NamiraConfigs | 51'
+      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 52'
       
   - name: All-Proxies
     type: select
     proxies:
-      - '🇫🇷 FR | 🟢 | trojan | @NamiraConfigs | 45'
-      - '🇫🇷 FR | 🟢 | trojan | @NamiraConfigs | 46'
-      - '🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 47'
-      - '🇺🇸 US | 🟢 | vless | @NamiraConfigs | 48'
       - '🇺🇸 US | 🟢 | vless | @NamiraConfigs | 49'
+      - '🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 50'
+      - '🇪🇪 EE | 🟢 | vless | @NamiraConfigs | 51'
+      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 52'
 
 rules:
   - IP-CIDR,127.0.0.1/32,DIRECT,no-resolve
