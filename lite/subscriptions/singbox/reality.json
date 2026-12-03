@@ -105,14 +105,14 @@
             "type": "selector",
             "outbounds": [
                 "URL-TEST",
-                "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 49"
+                "🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 49"
             ]
         },
         {
             "tag": "URL-TEST",
             "type": "urltest",
             "outbounds": [
-                "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 49"
+                "🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 49"
             ],
             "url": "https://www.gstatic.com/generate_204",
             "interval": "3m",
@@ -135,25 +135,25 @@
             "type": "dns"
         },
         {
-            "tag": "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 49",
+            "tag": "🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 49",
             "type": "vless",
-            "server": "153.52.155.139",
-            "server_port": 8459,
-            "uuid": "1466443a-f581-4df6-869b-8c6b4e07cff0",
+            "server": "panel.jeprost.ir",
+            "server_port": 2083,
+            "uuid": "b6464806-0867-426e-862b-3b86007ce2f5",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "nl-edge.airlinesvpn.com",
+                "server_name": "www.samsung.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "firefox"
+                    "fingerprint": "chrome"
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "mTSn98b4yZG3im3ITn-kNLPbT8ljc9ILvAqiT4jyKXk",
-                    "short_id": "0f0e381ec0c4690d"
+                    "public_key": "llKlcNb9vVsBclt6U2Q9hhTln9jYZGuqW9-fM3s7yX8",
+                    "short_id": "f2bba7dc63ccbfee"
                 }
             }
         }

@@ -17,9 +17,9 @@ dns:
   nameserver: [8.8.4.4, 1.0.0.1, "https://1.0.0.1/dns-query"]
 
 proxies:
-  - {"name":"🇪🇪 EE | 🟢 | vless | @NamiraConfigs | 51","type":"vless","server":"141.0.187.7","port":11443,"uuid":"df198807-16c0-4ad9-b6e5-db6e97f42b03","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"141.0.187.6","flow":"xtls-rprx-vision","reality-opts":{"public-key":"945vNebBQgPKkgABK0nHHRh35q3gVrmaUbShAVBRSWg","short-id":"21bb339df984afbd"}}
-  - {"name":"🇺🇸 US | 🟢 | vless | @NamiraConfigs | 49","type":"vless","server":"coughed-gongs.freevideochats.org","port":443,"uuid":"1afb3cdb-046a-42f4-8996-530803920125","tls":true,"network":"xhttp","client-fingerprint":"chrome","udp":true,"servername":"worldoftanks.com","reality-opts":{"public-key":"iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM"}}
-  - {"name":"🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 50","type":"vless","server":"panel.jeprost.ir","port":2083,"uuid":"b98cfc0a-4ca5-41e3-b777-884394ce116b","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"www.samsung.com","reality-opts":{"public-key":"llKlcNb9vVsBclt6U2Q9hhTln9jYZGuqW9-fM3s7yX8","short-id":"aa1d1ed72c"}}
+  - {"name":"🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 45","type":"vless","server":"panel.jeprost.ir","port":2083,"uuid":"7099415d-0216-427c-b876-f90fb15c7763","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"www.samsung.com","reality-opts":{"public-key":"llKlcNb9vVsBclt6U2Q9hhTln9jYZGuqW9-fM3s7yX8","short-id":"24d489f3"}}
+  - {"name":"🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 49","type":"vless","server":"panel.jeprost.ir","port":2083,"uuid":"b6464806-0867-426e-862b-3b86007ce2f5","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"www.samsung.com","reality-opts":{"public-key":"llKlcNb9vVsBclt6U2Q9hhTln9jYZGuqW9-fM3s7yX8","short-id":"f2bba7dc63ccbfee"}}
+  - {"name":"🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 48","type":"vless","server":"31.77.9.90","port":443,"uuid":"e894c08a-fecc-46f5-bf03-c95d0274c79d","tls":true,"network":"xhttp","client-fingerprint":null,"udp":true,"servername":"lesson134.schoolpizorbz.xyz","reality-opts":{"public-key":"jsP0g9RSeZmiSu7u9uIJ2D8RLi0yAzz8AlZNte9SOkk","short-id":"d115b28714b7f1c6"}}
 
 rule-providers:
   ir_domains:
@@ -50,25 +50,25 @@ proxy-groups:
     interval: 300
     tolerance: 50 
     proxies:
-      - '🇪🇪 EE | 🟢 | vless | @NamiraConfigs | 51'
-      - '🇺🇸 US | 🟢 | vless | @NamiraConfigs | 49'
-      - '🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 50'
+      - '🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 45'
+      - '🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 49'
+      - '🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 48'
 
   - name: 📉 Fallback
     type: fallback
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies:
-      - '🇪🇪 EE | 🟢 | vless | @NamiraConfigs | 51'
-      - '🇺🇸 US | 🟢 | vless | @NamiraConfigs | 49'
-      - '🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 50'
+      - '🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 45'
+      - '🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 49'
+      - '🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 48'
       
   - name: All-Proxies
     type: select
     proxies:
-      - '🇪🇪 EE | 🟢 | vless | @NamiraConfigs | 51'
-      - '🇺🇸 US | 🟢 | vless | @NamiraConfigs | 49'
-      - '🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 50'
+      - '🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 45'
+      - '🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 49'
+      - '🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 48'
 
 rules:
   - IP-CIDR,127.0.0.1/32,DIRECT,no-resolve

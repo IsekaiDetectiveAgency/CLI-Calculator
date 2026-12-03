@@ -17,7 +17,7 @@ dns:
   nameserver: [8.8.4.4, 1.0.0.1, "https://1.0.0.1/dns-query"]
 
 proxies:
-  - {"name":"🇪🇪 EE | 🟢 | vless | @NamiraConfigs | 51","type":"vless","server":"141.0.187.7","port":11443,"uuid":"df198807-16c0-4ad9-b6e5-db6e97f42b03","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"141.0.187.6","flow":"xtls-rprx-vision","reality-opts":{"public-key":"945vNebBQgPKkgABK0nHHRh35q3gVrmaUbShAVBRSWg","short-id":"21bb339df984afbd"}}
+  - {"name":"🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 48","type":"vless","server":"31.77.9.90","port":443,"uuid":"e894c08a-fecc-46f5-bf03-c95d0274c79d","tls":true,"network":"xhttp","client-fingerprint":null,"udp":true,"servername":"lesson134.schoolpizorbz.xyz","reality-opts":{"public-key":"jsP0g9RSeZmiSu7u9uIJ2D8RLi0yAzz8AlZNte9SOkk","short-id":"d115b28714b7f1c6"}}
 
 rule-providers:
   ir_domains:
@@ -48,19 +48,19 @@ proxy-groups:
     interval: 300
     tolerance: 50 
     proxies:
-      - '🇪🇪 EE | 🟢 | vless | @NamiraConfigs | 51'
+      - '🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 48'
 
   - name: 📉 Fallback
     type: fallback
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies:
-      - '🇪🇪 EE | 🟢 | vless | @NamiraConfigs | 51'
+      - '🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 48'
       
   - name: All-Proxies
     type: select
     proxies:
-      - '🇪🇪 EE | 🟢 | vless | @NamiraConfigs | 51'
+      - '🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 48'
 
 rules:
   - IP-CIDR,127.0.0.1/32,DIRECT,no-resolve

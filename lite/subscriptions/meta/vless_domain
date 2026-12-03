@@ -17,7 +17,7 @@ dns:
   nameserver: [8.8.4.4, 1.0.0.1, "https://1.0.0.1/dns-query"]
 
 proxies:
-  - {"name":"🇵🇱 PL | 🟢 | vless | @NamiraConfigs | 55","type":"vless","server":"poland.mmdaqaorg.xyz","port":2052,"uuid":"f8c7f023-a83a-477d-8370-bc1fe1028cf1","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"microsoft.com","reality-opts":{"public-key":"4sRhxjIQidAwf3o25JROTc47G4NIrrLXyRsCxdPsYl0","short-id":"8d1501"}}
+  - {"name":"🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 49","type":"vless","server":"panel.jeprost.ir","port":2083,"uuid":"b6464806-0867-426e-862b-3b86007ce2f5","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"www.samsung.com","reality-opts":{"public-key":"llKlcNb9vVsBclt6U2Q9hhTln9jYZGuqW9-fM3s7yX8","short-id":"f2bba7dc63ccbfee"}}
 
 rule-providers:
   ir_domains:
@@ -48,19 +48,19 @@ proxy-groups:
     interval: 300
     tolerance: 50 
     proxies:
-      - '🇵🇱 PL | 🟢 | vless | @NamiraConfigs | 55'
+      - '🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 49'
 
   - name: 📉 Fallback
     type: fallback
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies:
-      - '🇵🇱 PL | 🟢 | vless | @NamiraConfigs | 55'
+      - '🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 49'
       
   - name: All-Proxies
     type: select
     proxies:
-      - '🇵🇱 PL | 🟢 | vless | @NamiraConfigs | 55'
+      - '🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 49'
 
 rules:
   - IP-CIDR,127.0.0.1/32,DIRECT,no-resolve
