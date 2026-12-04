@@ -17,9 +17,8 @@ dns:
   nameserver: [8.8.4.4, 1.0.0.1, "https://1.0.0.1/dns-query"]
 
 proxies:
-  - {"name":"🇦🇱 AL | 🟢 | vless | @NamiraConfigs | 46","type":"vless","server":"vpn-4b16.al1.wcloud.pw","port":443,"uuid":"012c68c0-8f80-4f42-a6c3-1c30b775c2c1","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"vpn-4b16.al1.wcloud.pw","reality-opts":{"public-key":"OFBslJZsRDzVsaHWZm2GiT6HcLaP8rMfaHIjWUXQ1x0","short-id":"dcbb245cace3e01e"}}
-  - {"name":"🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 47","type":"vless","server":"panel.jorvexo.ir","port":1152,"uuid":"ab00bd74-815f-4199-96aa-8e726317d77f","tls":true,"network":"xhttp","client-fingerprint":"chrome","udp":true,"servername":"in.tradingview.com","reality-opts":{"public-key":"Fmhl6wGywDftzMcxYFyzGrlHvP-XCwujzo_ULibHfHE","short-id":"ead6bdba606219a2"}}
-  - {"name":"🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 50","type":"vless","server":"vme.kandochii.ir","port":11899,"uuid":"e7f97a40-74eb-418e-8410-41baf0a2ca1d","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"vme.kandochii.ir","flow":"xtls-rprx-vision"}
+  - {"name":"🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 48","type":"vless","server":"fdn1.gmax12.ir","port":8080,"uuid":"0e1901cc-77b0-4415-b17f-bb2cc45a9a4b","tls":true,"network":"tcp","client-fingerprint":"firefox","udp":true,"servername":"tgju.org","flow":"xtls-rprx-vision","reality-opts":{"public-key":"tIQQp41fRrliguh9hOjPdKHkR5P_tFHqfhpHU_SKazc","short-id":"eb11f7630faaaf60"}}
+  - {"name":"🇧🇬 BG | 🟢 | vless | @NamiraConfigs | 51","type":"vless","server":"p11real1.greewebservices.ir","port":1020,"uuid":"ac2cd4f1-769a-4702-a1ea-e102541519d2","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"play.googleapis.com","reality-opts":{"public-key":"xwbp4EcOtus1W5Au4XCJJbCl9jCb4DwGgYQYEwUDqTY","short-id":"354e34396eaa89ab"}}
 
 rule-providers:
   ir_domains:
@@ -50,25 +49,22 @@ proxy-groups:
     interval: 300
     tolerance: 50 
     proxies:
-      - '🇦🇱 AL | 🟢 | vless | @NamiraConfigs | 46'
-      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 47'
-      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 50'
+      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 48'
+      - '🇧🇬 BG | 🟢 | vless | @NamiraConfigs | 51'
 
   - name: 📉 Fallback
     type: fallback
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies:
-      - '🇦🇱 AL | 🟢 | vless | @NamiraConfigs | 46'
-      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 47'
-      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 50'
+      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 48'
+      - '🇧🇬 BG | 🟢 | vless | @NamiraConfigs | 51'
       
   - name: All-Proxies
     type: select
     proxies:
-      - '🇦🇱 AL | 🟢 | vless | @NamiraConfigs | 46'
-      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 47'
-      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 50'
+      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 48'
+      - '🇧🇬 BG | 🟢 | vless | @NamiraConfigs | 51'
 
 rules:
   - IP-CIDR,127.0.0.1/32,DIRECT,no-resolve

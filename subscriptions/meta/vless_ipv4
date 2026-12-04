@@ -17,7 +17,8 @@ dns:
   nameserver: [8.8.4.4, 1.0.0.1, "https://1.0.0.1/dns-query"]
 
 proxies:
-  - {"name":"🇺🇸 US | 🟢 | vless | @NamiraConfigs | 48","type":"vless","server":"104.19.230.21","port":443,"uuid":"a25e0e1d-a6ee-41a7-89d6-5dda0e9a6c49","tls":true,"network":"ws","client-fingerprint":"chrome","udp":true,"servername":"worker3.libagom721.workers.dev","ws-opts":{"path":"/","headers":{"Host":"worker3.libagom721.workers.dev"}}}
+  - {"name":"🇩🇪 DE | 🔴 | vless | @NamiraConfigs | 49","type":"vless","server":"91.107.152.118","port":8443,"uuid":"233a6319-d069-494f-a508-b6ddf3ad8a67","tls":false,"network":"tcp","client-fingerprint":"chrome","udp":true,"flow":"xtls-rprx-vision"}
+  - {"name":"🇨🇿 CZ | 🟢 | vless | @NamiraConfigs | 50","type":"vless","server":"185.250.72.155","port":443,"uuid":"432f1f11-002f-4eb2-ba07-0ae313e4a2fd","tls":true,"network":"xhttp","client-fingerprint":"chrome","udp":true,"servername":"trky-orng-bye-god-xn--fhq0la447aac5504dea701axr1g.maniyadg7shard.ir"}
 
 rule-providers:
   ir_domains:
@@ -48,19 +49,22 @@ proxy-groups:
     interval: 300
     tolerance: 50 
     proxies:
-      - '🇺🇸 US | 🟢 | vless | @NamiraConfigs | 48'
+      - '🇩🇪 DE | 🔴 | vless | @NamiraConfigs | 49'
+      - '🇨🇿 CZ | 🟢 | vless | @NamiraConfigs | 50'
 
   - name: 📉 Fallback
     type: fallback
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies:
-      - '🇺🇸 US | 🟢 | vless | @NamiraConfigs | 48'
+      - '🇩🇪 DE | 🔴 | vless | @NamiraConfigs | 49'
+      - '🇨🇿 CZ | 🟢 | vless | @NamiraConfigs | 50'
       
   - name: All-Proxies
     type: select
     proxies:
-      - '🇺🇸 US | 🟢 | vless | @NamiraConfigs | 48'
+      - '🇩🇪 DE | 🔴 | vless | @NamiraConfigs | 49'
+      - '🇨🇿 CZ | 🟢 | vless | @NamiraConfigs | 50'
 
 rules:
   - IP-CIDR,127.0.0.1/32,DIRECT,no-resolve

@@ -105,14 +105,14 @@
             "type": "selector",
             "outbounds": [
                 "URL-TEST",
-                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 50"
+                "🇫🇷 FR | 🟢 | trojan | @NamiraConfigs | 52"
             ]
         },
         {
             "tag": "URL-TEST",
             "type": "urltest",
             "outbounds": [
-                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 50"
+                "🇫🇷 FR | 🟢 | trojan | @NamiraConfigs | 52"
             ],
             "url": "https://www.gstatic.com/generate_204",
             "interval": "3m",
@@ -135,22 +135,11 @@
             "type": "dns"
         },
         {
-            "tag": "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 50",
-            "type": "vless",
-            "server": "vme.kandochii.ir",
-            "server_port": 11899,
-            "uuid": "e7f97a40-74eb-418e-8410-41baf0a2ca1d",
-            "flow": "xtls-rprx-vision",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "vme.kandochii.ir",
-                "insecure": true,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                }
-            }
+            "tag": "🇫🇷 FR | 🟢 | trojan | @NamiraConfigs | 52",
+            "type": "trojan",
+            "server": "panel.jeprost.ir",
+            "server_port": 2097,
+            "password": "db649992e6c646be962597d0c3ac980f"
         }
     ],
     "route": {
