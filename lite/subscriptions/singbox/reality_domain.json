@@ -105,14 +105,14 @@
             "type": "selector",
             "outbounds": [
                 "URL-TEST",
-                "🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 49"
+                "🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 51"
             ]
         },
         {
             "tag": "URL-TEST",
             "type": "urltest",
             "outbounds": [
-                "🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 49"
+                "🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 51"
             ],
             "url": "https://www.gstatic.com/generate_204",
             "interval": "3m",
@@ -135,11 +135,11 @@
             "type": "dns"
         },
         {
-            "tag": "🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 49",
+            "tag": "🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 51",
             "type": "vless",
             "server": "panel.jeprost.ir",
             "server_port": 2083,
-            "uuid": "b6464806-0867-426e-862b-3b86007ce2f5",
+            "uuid": "4f4d7b01-0768-496b-a1a8-47fc29e9f04c",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
@@ -153,7 +153,7 @@
                 "reality": {
                     "enabled": true,
                     "public_key": "llKlcNb9vVsBclt6U2Q9hhTln9jYZGuqW9-fM3s7yX8",
-                    "short_id": "f2bba7dc63ccbfee"
+                    "short_id": "3c2fde51018877"
                 }
             }
         }
