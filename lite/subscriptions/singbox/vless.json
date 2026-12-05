@@ -105,14 +105,14 @@
             "type": "selector",
             "outbounds": [
                 "URL-TEST",
-                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 50"
+                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 51"
             ]
         },
         {
             "tag": "URL-TEST",
             "type": "urltest",
             "outbounds": [
-                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 50"
+                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 51"
             ],
             "url": "https://www.gstatic.com/generate_204",
             "interval": "3m",
@@ -135,16 +135,16 @@
             "type": "dns"
         },
         {
-            "tag": "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 50",
+            "tag": "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 51",
             "type": "vless",
-            "server": "vme.kandochii.ir",
-            "server_port": 11899,
-            "uuid": "e7f97a40-74eb-418e-8410-41baf0a2ca1d",
+            "server": "static.152.3.18.78.clients.your-server.de",
+            "server_port": 8443,
+            "uuid": "c8cfbab2-e77c-4786-8a11-0ecb99e5a52d",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "vme.kandochii.ir",
+                "server_name": "static.159.132.31.2.clients.your-server.de",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
