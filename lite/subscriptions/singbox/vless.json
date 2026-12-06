@@ -105,14 +105,14 @@
             "type": "selector",
             "outbounds": [
                 "URL-TEST",
-                "🇹🇷 TR | 🔴 | vless | @NamiraConfigs | 51"
+                "🇸🇪 SE | 🟢 | vless | @NamiraConfigs | 50"
             ]
         },
         {
             "tag": "URL-TEST",
             "type": "urltest",
             "outbounds": [
-                "🇹🇷 TR | 🔴 | vless | @NamiraConfigs | 51"
+                "🇸🇪 SE | 🟢 | vless | @NamiraConfigs | 50"
             ],
             "url": "https://www.gstatic.com/generate_204",
             "interval": "3m",
@@ -135,13 +135,27 @@
             "type": "dns"
         },
         {
-            "tag": "🇹🇷 TR | 🔴 | vless | @NamiraConfigs | 51",
+            "tag": "🇸🇪 SE | 🟢 | vless | @NamiraConfigs | 50",
             "type": "vless",
-            "server": "tr.subscriptionservice.ir",
-            "server_port": 8443,
-            "uuid": "f9684004-228f-4d1d-a036-c5cc3d9cecf9",
-            "flow": "",
-            "packet_encoding": "xudp"
+            "server": "seq.sublinkplas.ir",
+            "server_port": 12190,
+            "uuid": "aa4d3b26-6ba6-45ee-afcb-0098af320b74",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "delivery.mp.microsoft.com",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "firefox"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "33hVTwP-1rQYG0F92oXJ-o1zPo4Cc8n2Uml_i9tv6XM",
+                    "short_id": "3e5cba1bd6eb6221"
+                }
+            }
         }
     ],
     "route": {
