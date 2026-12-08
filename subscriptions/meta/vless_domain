@@ -17,8 +17,10 @@ dns:
   nameserver: [8.8.4.4, 1.0.0.1, "https://1.0.0.1/dns-query"]
 
 proxies:
-  - {"name":"🇺🇸 US | 🟢 | vless | @NamiraConfigs | 51","type":"vless","server":"panel-silence.snqko10.workers.dev","port":2053,"uuid":"f81540ad-60b1-4217-ac84-60489b09d0aa","tls":true,"network":"ws","client-fingerprint":"chrome","udp":true,"servername":"panel-silence.snqko10.workers.dev","ws-opts":{"path":"/?ed=2048","headers":{"Host":"panel-silence.snqko10.workers.dev"}}}
-  - {"name":"🇸🇪 SE | 🟢 | vless | @NamiraConfigs | 52","type":"vless","server":"6d0d3ct.se5.h1clayd.shop","port":443,"uuid":"2d0e52a0-2600-46a2-9b98-14ac868ce341","tls":true,"network":"tcp","client-fingerprint":"firefox","udp":true,"servername":"6d0d3ct.se5.h1clayd.shop","reality-opts":{"public-key":"N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k","short-id":"5d790b096b251cd7"}}
+  - {"name":"🇫🇮 FI | 🟢 | vless | @NamiraConfigs | 48","type":"vless","server":"fi1.detectivegame.world","port":8010,"uuid":"43875cea-4940-4e9c-8362-b3858171968f","tls":true,"network":"xhttp","client-fingerprint":"chrome","udp":true,"servername":"fi1.detectivegame.world"}
+  - {"name":"🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 49","type":"vless","server":"vde.b.qaz.it.com","port":9543,"uuid":"a47bfd8d-1bcd-4724-ac9e-caf6b04eb8e1","tls":true,"network":"tcp","client-fingerprint":"firefox","udp":true,"servername":"storage.yandexcloud.net","flow":"xtls-rprx-vision","reality-opts":{"public-key":"M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc","short-id":"123abcdf"}}
+  - {"name":"🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 50","type":"vless","server":"panel.jeprost.ir","port":2083,"uuid":"4535bfde-24db-4396-a3fe-2ea9352cc6db","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"www.samsung.com","reality-opts":{"public-key":"llKlcNb9vVsBclt6U2Q9hhTln9jYZGuqW9-fM3s7yX8","short-id":"05de48de0dc9"}}
+  - {"name":"🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 51","type":"vless","server":"panel.jorvexo.ir","port":1152,"uuid":"a27fb31a-4828-494b-a287-04f1d6202422","tls":true,"network":"xhttp","client-fingerprint":"chrome","udp":true,"servername":"in.tradingview.com","reality-opts":{"public-key":"Fmhl6wGywDftzMcxYFyzGrlHvP-XCwujzo_ULibHfHE","short-id":"ead6bdba606219a2"}}
 
 rule-providers:
   ir_domains:
@@ -49,22 +51,28 @@ proxy-groups:
     interval: 300
     tolerance: 50 
     proxies:
-      - '🇺🇸 US | 🟢 | vless | @NamiraConfigs | 51'
-      - '🇸🇪 SE | 🟢 | vless | @NamiraConfigs | 52'
+      - '🇫🇮 FI | 🟢 | vless | @NamiraConfigs | 48'
+      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 49'
+      - '🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 50'
+      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 51'
 
   - name: 📉 Fallback
     type: fallback
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies:
-      - '🇺🇸 US | 🟢 | vless | @NamiraConfigs | 51'
-      - '🇸🇪 SE | 🟢 | vless | @NamiraConfigs | 52'
+      - '🇫🇮 FI | 🟢 | vless | @NamiraConfigs | 48'
+      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 49'
+      - '🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 50'
+      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 51'
       
   - name: All-Proxies
     type: select
     proxies:
-      - '🇺🇸 US | 🟢 | vless | @NamiraConfigs | 51'
-      - '🇸🇪 SE | 🟢 | vless | @NamiraConfigs | 52'
+      - '🇫🇮 FI | 🟢 | vless | @NamiraConfigs | 48'
+      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 49'
+      - '🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 50'
+      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 51'
 
 rules:
   - IP-CIDR,127.0.0.1/32,DIRECT,no-resolve
