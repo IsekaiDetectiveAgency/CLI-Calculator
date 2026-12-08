@@ -17,8 +17,7 @@ dns:
   nameserver: [8.8.4.4, 1.0.0.1, "https://1.0.0.1/dns-query"]
 
 proxies:
-  - {"name":"🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 46","type":"vless","server":"leviko-nl2019.shopingggg.ir","port":443,"uuid":"30371d35-af2a-4ed4-a7c7-d45a03a37a4d","tls":true,"network":"xhttp","client-fingerprint":null,"udp":true,"servername":"www.samsung.com","reality-opts":{"public-key":"AzPKg6bNSyxN9wWNYPbYKtxbh6z4OxyryhNoa_U-u2Y","short-id":"fced7dc1d1f38b1e"}}
-  - {"name":"🇺🇸 US | 🟢 | vless | @NamiraConfigs | 48","type":"vless","server":"dry-snow-82af.xncncnxnnsnz.workers.dev","port":8443,"uuid":"70bd7e36-518b-4ff7-a185-9085d220bdda","tls":true,"network":"ws","client-fingerprint":"chrome","udp":true,"servername":"dry-snow-82af.xncncnxnnsnz.workers.dev","ws-opts":{"path":"/?ed=2560","headers":{"Host":"dry-snow-82af.xncncnxnnsnz.workers.dev"}}}
+
 
 rule-providers:
   ir_domains:
@@ -49,22 +48,19 @@ proxy-groups:
     interval: 300
     tolerance: 50 
     proxies:
-      - '🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 46'
-      - '🇺🇸 US | 🟢 | vless | @NamiraConfigs | 48'
+
 
   - name: 📉 Fallback
     type: fallback
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies:
-      - '🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 46'
-      - '🇺🇸 US | 🟢 | vless | @NamiraConfigs | 48'
+
       
   - name: All-Proxies
     type: select
     proxies:
-      - '🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 46'
-      - '🇺🇸 US | 🟢 | vless | @NamiraConfigs | 48'
+
 
 rules:
   - IP-CIDR,127.0.0.1/32,DIRECT,no-resolve

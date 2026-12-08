@@ -17,7 +17,8 @@ dns:
   nameserver: [8.8.4.4, 1.0.0.1, "https://1.0.0.1/dns-query"]
 
 proxies:
-  - {"name":"🇵🇱 PL | 🟢 | vless | @NamiraConfigs | 47","type":"vless","server":"144.31.4.91","port":443,"uuid":"4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11","tls":true,"network":"tcp","client-fingerprint":null,"udp":true,"servername":"pl2.nfnpx.online","flow":"xtls-rprx-vision","reality-opts":{"public-key":"LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4","short-id":"c47eebaddf019503"}}
+  - {"name":"🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 49","type":"vless","server":"81.90.25.216","port":443,"uuid":"cf4bb54a-7b88-4edf-962b-8068c7ecfffa","tls":true,"network":"tcp","client-fingerprint":"firefox","udp":true,"servername":"gm2.cdnbeelinebp.space","flow":"xtls-rprx-vision","reality-opts":{"public-key":"Zt0h6JXTBSsDwgl1duhGNc3q6tpE1IVYbJcThjTN9gY","short-id":"072e288e84e5dd58"}}
+  - {"name":"🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 51","type":"vless","server":"212.80.221.85","port":2083,"uuid":"67333e70-6dec-4a66-ae01-37d951dfbc81","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"play.google.com","reality-opts":{"public-key":"34LGZRaXmTZ60EBrxDOjXG5yiisKpgmcsuBV3aEWqUc","short-id":"1f3760e88518b10f"}}
 
 rule-providers:
   ir_domains:
@@ -48,19 +49,22 @@ proxy-groups:
     interval: 300
     tolerance: 50 
     proxies:
-      - '🇵🇱 PL | 🟢 | vless | @NamiraConfigs | 47'
+      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 49'
+      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 51'
 
   - name: 📉 Fallback
     type: fallback
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies:
-      - '🇵🇱 PL | 🟢 | vless | @NamiraConfigs | 47'
+      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 49'
+      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 51'
       
   - name: All-Proxies
     type: select
     proxies:
-      - '🇵🇱 PL | 🟢 | vless | @NamiraConfigs | 47'
+      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 49'
+      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 51'
 
 rules:
   - IP-CIDR,127.0.0.1/32,DIRECT,no-resolve

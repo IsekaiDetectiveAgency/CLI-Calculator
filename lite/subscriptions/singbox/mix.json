@@ -105,14 +105,14 @@
             "type": "selector",
             "outbounds": [
                 "URL-TEST",
-                "🇸🇨 SC | 🟢 | vless | @NamiraConfigs | 49"
+                "🇹🇷 TR | 🟢 | vless | @NamiraConfigs | 53"
             ]
         },
         {
             "tag": "URL-TEST",
             "type": "urltest",
             "outbounds": [
-                "🇸🇨 SC | 🟢 | vless | @NamiraConfigs | 49"
+                "🇹🇷 TR | 🟢 | vless | @NamiraConfigs | 53"
             ],
             "url": "https://www.gstatic.com/generate_204",
             "interval": "3m",
@@ -135,16 +135,16 @@
             "type": "dns"
         },
         {
-            "tag": "🇸🇨 SC | 🟢 | vless | @NamiraConfigs | 49",
+            "tag": "🇹🇷 TR | 🟢 | vless | @NamiraConfigs | 53",
             "type": "vless",
-            "server": "196.245.153.92",
+            "server": "trn37.mobileemdad.top",
             "server_port": 443,
-            "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
+            "uuid": "3d83dc75-2203-4319-b8d9-08587df0cc61",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "717252g.nl8.h1clayd.click",
+                "server_name": "delivery.mp.microsoft.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
@@ -152,13 +152,9 @@
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU",
-                    "short_id": "d3bd772514c87d28"
+                    "public_key": "PjR-SM4fOm2fY4mTqWoqZDRyxontvpailM0gBqUxlUQ",
+                    "short_id": "070a23aed243"
                 }
-            },
-            "transport": {
-                "type": "grpc",
-                "service_name": "204adda7e3da"
             }
         }
     ],
