@@ -17,7 +17,8 @@ dns:
   nameserver: [8.8.4.4, 1.0.0.1, "https://1.0.0.1/dns-query"]
 
 proxies:
-  - {"name":"🇫🇮 FI | 🟢 | vless | @NamiraConfigs | 47","type":"vless","server":"31.76.30.253","port":8010,"uuid":"43875cea-4940-4e9c-8362-b3858171968f","tls":true,"network":"xhttp","client-fingerprint":"chrome","udp":true,"servername":"fi2.detectivegame.world"}
+  - {"name":"🇺🇸 US | 🟢 | vless | @NamiraConfigs | 45","type":"vless","server":"8.6.112.0","port":443,"uuid":"e324f793-580c-43b7-9d23-58119efbcc9d","tls":true,"network":"ws","client-fingerprint":"chrome","udp":true,"servername":"worker3.cexop17836.workers.dev","ws-opts":{"path":"/","headers":{"Host":"worker3.cexop17836.workers.dev"}}}
+  - {"name":"🇵🇱 PL | 🟢 | vless | @NamiraConfigs | 47","type":"vless","server":"144.31.4.91","port":443,"uuid":"4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11","tls":true,"network":"tcp","client-fingerprint":null,"udp":true,"servername":"pl2.nfnpx.online","flow":"xtls-rprx-vision","reality-opts":{"public-key":"LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4","short-id":"c47eebaddf019503"}}
 
 rule-providers:
   ir_domains:
@@ -48,19 +49,22 @@ proxy-groups:
     interval: 300
     tolerance: 50 
     proxies:
-      - '🇫🇮 FI | 🟢 | vless | @NamiraConfigs | 47'
+      - '🇺🇸 US | 🟢 | vless | @NamiraConfigs | 45'
+      - '🇵🇱 PL | 🟢 | vless | @NamiraConfigs | 47'
 
   - name: 📉 Fallback
     type: fallback
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies:
-      - '🇫🇮 FI | 🟢 | vless | @NamiraConfigs | 47'
+      - '🇺🇸 US | 🟢 | vless | @NamiraConfigs | 45'
+      - '🇵🇱 PL | 🟢 | vless | @NamiraConfigs | 47'
       
   - name: All-Proxies
     type: select
     proxies:
-      - '🇫🇮 FI | 🟢 | vless | @NamiraConfigs | 47'
+      - '🇺🇸 US | 🟢 | vless | @NamiraConfigs | 45'
+      - '🇵🇱 PL | 🟢 | vless | @NamiraConfigs | 47'
 
 rules:
   - IP-CIDR,127.0.0.1/32,DIRECT,no-resolve

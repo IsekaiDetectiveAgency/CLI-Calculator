@@ -105,14 +105,14 @@
             "type": "selector",
             "outbounds": [
                 "URL-TEST",
-                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 52"
+                "🇸🇨 SC | 🟢 | vless | @NamiraConfigs | 49"
             ]
         },
         {
             "tag": "URL-TEST",
             "type": "urltest",
             "outbounds": [
-                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 52"
+                "🇸🇨 SC | 🟢 | vless | @NamiraConfigs | 49"
             ],
             "url": "https://www.gstatic.com/generate_204",
             "interval": "3m",
@@ -135,25 +135,30 @@
             "type": "dns"
         },
         {
-            "tag": "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 52",
+            "tag": "🇸🇨 SC | 🟢 | vless | @NamiraConfigs | 49",
             "type": "vless",
-            "server": "179.254.166.8",
+            "server": "196.245.153.92",
             "server_port": 443,
-            "uuid": "ae63fc82-33cf-4e57-abf1-431067ee54ff",
-            "flow": "",
+            "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
+            "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "rankbackoff.cleanfoodshop.org",
+                "server_name": "717252g.nl8.h1clayd.click",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "chrome"
+                    "fingerprint": "ios"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU",
+                    "short_id": "d3bd772514c87d28"
                 }
             },
             "transport": {
                 "type": "grpc",
-                "service_name": "/grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/"
+                "service_name": "204adda7e3da"
             }
         }
     ],

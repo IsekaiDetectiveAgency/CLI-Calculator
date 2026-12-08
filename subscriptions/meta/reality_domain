@@ -17,9 +17,7 @@ dns:
   nameserver: [8.8.4.4, 1.0.0.1, "https://1.0.0.1/dns-query"]
 
 proxies:
-  - {"name":"🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 49","type":"vless","server":"vde.b.qaz.it.com","port":9543,"uuid":"a47bfd8d-1bcd-4724-ac9e-caf6b04eb8e1","tls":true,"network":"tcp","client-fingerprint":"firefox","udp":true,"servername":"storage.yandexcloud.net","flow":"xtls-rprx-vision","reality-opts":{"public-key":"M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc","short-id":"123abcdf"}}
-  - {"name":"🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 50","type":"vless","server":"panel.jeprost.ir","port":2083,"uuid":"4535bfde-24db-4396-a3fe-2ea9352cc6db","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"www.samsung.com","reality-opts":{"public-key":"llKlcNb9vVsBclt6U2Q9hhTln9jYZGuqW9-fM3s7yX8","short-id":"05de48de0dc9"}}
-  - {"name":"🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 51","type":"vless","server":"panel.jorvexo.ir","port":1152,"uuid":"a27fb31a-4828-494b-a287-04f1d6202422","tls":true,"network":"xhttp","client-fingerprint":"chrome","udp":true,"servername":"in.tradingview.com","reality-opts":{"public-key":"Fmhl6wGywDftzMcxYFyzGrlHvP-XCwujzo_ULibHfHE","short-id":"ead6bdba606219a2"}}
+  - {"name":"🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 46","type":"vless","server":"leviko-nl2019.shopingggg.ir","port":443,"uuid":"30371d35-af2a-4ed4-a7c7-d45a03a37a4d","tls":true,"network":"xhttp","client-fingerprint":null,"udp":true,"servername":"www.samsung.com","reality-opts":{"public-key":"AzPKg6bNSyxN9wWNYPbYKtxbh6z4OxyryhNoa_U-u2Y","short-id":"fced7dc1d1f38b1e"}}
 
 rule-providers:
   ir_domains:
@@ -50,25 +48,19 @@ proxy-groups:
     interval: 300
     tolerance: 50 
     proxies:
-      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 49'
-      - '🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 50'
-      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 51'
+      - '🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 46'
 
   - name: 📉 Fallback
     type: fallback
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies:
-      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 49'
-      - '🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 50'
-      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 51'
+      - '🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 46'
       
   - name: All-Proxies
     type: select
     proxies:
-      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 49'
-      - '🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 50'
-      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 51'
+      - '🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 46'
 
 rules:
   - IP-CIDR,127.0.0.1/32,DIRECT,no-resolve

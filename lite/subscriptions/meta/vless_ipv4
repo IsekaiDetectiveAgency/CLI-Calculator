@@ -17,7 +17,7 @@ dns:
   nameserver: [8.8.4.4, 1.0.0.1, "https://1.0.0.1/dns-query"]
 
 proxies:
-  - {"name":"🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 52","type":"vless","server":"179.254.166.8","port":443,"uuid":"ae63fc82-33cf-4e57-abf1-431067ee54ff","tls":true,"network":"grpc","client-fingerprint":"chrome","udp":true,"servername":"rankbackoff.cleanfoodshop.org","grpc-opts":{"grpc-service-name":"/grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/"}}
+
 
 rule-providers:
   ir_domains:
@@ -48,19 +48,19 @@ proxy-groups:
     interval: 300
     tolerance: 50 
     proxies:
-      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 52'
+
 
   - name: 📉 Fallback
     type: fallback
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies:
-      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 52'
+
       
   - name: All-Proxies
     type: select
     proxies:
-      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 52'
+
 
 rules:
   - IP-CIDR,127.0.0.1/32,DIRECT,no-resolve
