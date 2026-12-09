@@ -105,14 +105,14 @@
             "type": "selector",
             "outbounds": [
                 "URL-TEST",
-                "🇹🇷 TR | 🟢 | vless | @NamiraConfigs | 53"
+                "🇳🇱 NL | 🔴 | vless | @NamiraConfigs | 54"
             ]
         },
         {
             "tag": "URL-TEST",
             "type": "urltest",
             "outbounds": [
-                "🇹🇷 TR | 🟢 | vless | @NamiraConfigs | 53"
+                "🇳🇱 NL | 🔴 | vless | @NamiraConfigs | 54"
             ],
             "url": "https://www.gstatic.com/generate_204",
             "interval": "3m",
@@ -135,27 +135,13 @@
             "type": "dns"
         },
         {
-            "tag": "🇹🇷 TR | 🟢 | vless | @NamiraConfigs | 53",
+            "tag": "🇳🇱 NL | 🔴 | vless | @NamiraConfigs | 54",
             "type": "vless",
-            "server": "trn37.mobileemdad.top",
-            "server_port": 443,
-            "uuid": "3d83dc75-2203-4319-b8d9-08587df0cc61",
-            "flow": "xtls-rprx-vision",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "delivery.mp.microsoft.com",
-                "insecure": true,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "ios"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "PjR-SM4fOm2fY4mTqWoqZDRyxontvpailM0gBqUxlUQ",
-                    "short_id": "070a23aed243"
-                }
-            }
+            "server": "no.krypton.info.tr",
+            "server_port": 1111,
+            "uuid": "91fecfe5-2b9e-4f65-96a3-ba5fc816be51",
+            "flow": "",
+            "packet_encoding": "xudp"
         }
     ],
     "route": {

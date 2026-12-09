@@ -17,8 +17,7 @@ dns:
   nameserver: [8.8.4.4, 1.0.0.1, "https://1.0.0.1/dns-query"]
 
 proxies:
-  - {"name":"🇮🇹 IT | 🟢 | vless | @NamiraConfigs | 52","type":"vless","server":"172.213.240.54","port":443,"uuid":"385773c5-dcda-436f-a271-7226ec6da178","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"dl.google.com","flow":"xtls-rprx-vision","reality-opts":{"public-key":"NQNGpXmYPxeXuLlEQhWppsXRqCiv1MT2M5ry7gmVSAE","short-id":"8d068b86dc62227f"}}
-  - {"name":"🇩🇰 DK | 🟢 | vless | @NamiraConfigs | 53","type":"vless","server":"9.205.153.93","port":443,"uuid":"4001213f-540e-42b3-8b70-b812a6ae981f","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"www.msftconnecttest.com","flow":"xtls-rprx-vision","reality-opts":{"public-key":"2aaXoXf7hqQi_f0vYkhu_1oAcxrwwf4F6h51ljvz-lg","short-id":"3e58f1cd0d95a553"}}
+  - {"name":"🇦🇺 AU | 🟢 | vless | @NamiraConfigs | 52","type":"vless","server":"196.242.10.27","port":443,"uuid":"2d6b68d0-8376-4338-8225-db1c8226a6eb","tls":true,"network":"raw","client-fingerprint":null,"udp":true,"servername":"8d3887t.nl25.h1clayd.shop","reality-opts":{"public-key":"U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM","short-id":"3c32e1d148f1b29c"}}
 
 rule-providers:
   ir_domains:
@@ -49,22 +48,19 @@ proxy-groups:
     interval: 300
     tolerance: 50 
     proxies:
-      - '🇮🇹 IT | 🟢 | vless | @NamiraConfigs | 52'
-      - '🇩🇰 DK | 🟢 | vless | @NamiraConfigs | 53'
+      - '🇦🇺 AU | 🟢 | vless | @NamiraConfigs | 52'
 
   - name: 📉 Fallback
     type: fallback
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies:
-      - '🇮🇹 IT | 🟢 | vless | @NamiraConfigs | 52'
-      - '🇩🇰 DK | 🟢 | vless | @NamiraConfigs | 53'
+      - '🇦🇺 AU | 🟢 | vless | @NamiraConfigs | 52'
       
   - name: All-Proxies
     type: select
     proxies:
-      - '🇮🇹 IT | 🟢 | vless | @NamiraConfigs | 52'
-      - '🇩🇰 DK | 🟢 | vless | @NamiraConfigs | 53'
+      - '🇦🇺 AU | 🟢 | vless | @NamiraConfigs | 52'
 
 rules:
   - IP-CIDR,127.0.0.1/32,DIRECT,no-resolve
