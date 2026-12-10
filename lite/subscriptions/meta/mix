@@ -17,7 +17,7 @@ dns:
   nameserver: [8.8.4.4, 1.0.0.1, "https://1.0.0.1/dns-query"]
 
 proxies:
-  - {"name":"🇳🇱 NL | 🔴 | vless | @NamiraConfigs | 54","type":"vless","server":"no.krypton.info.tr","port":1111,"uuid":"91fecfe5-2b9e-4f65-96a3-ba5fc816be51","tls":false,"network":"xhttp","client-fingerprint":"chrome","udp":true}
+  - {"name":"🇫🇮 FI | 🟢 | vless | @NamiraConfigs | 50","type":"vless","server":"109.122.195.183","port":25565,"uuid":"06fcc3c9-1853-4eaa-8ba4-de6b9a798939","tls":true,"network":"xhttp","client-fingerprint":null,"udp":true,"servername":"www.pinterest.com","reality-opts":{"public-key":"SH1_0D6JE-K7bwRHK8vQGfFWv19R9vTH9IBrFm-VfWo","short-id":"fdf99d671c6af0"}}
 
 rule-providers:
   ir_domains:
@@ -48,19 +48,19 @@ proxy-groups:
     interval: 300
     tolerance: 50 
     proxies:
-      - '🇳🇱 NL | 🔴 | vless | @NamiraConfigs | 54'
+      - '🇫🇮 FI | 🟢 | vless | @NamiraConfigs | 50'
 
   - name: 📉 Fallback
     type: fallback
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies:
-      - '🇳🇱 NL | 🔴 | vless | @NamiraConfigs | 54'
+      - '🇫🇮 FI | 🟢 | vless | @NamiraConfigs | 50'
       
   - name: All-Proxies
     type: select
     proxies:
-      - '🇳🇱 NL | 🔴 | vless | @NamiraConfigs | 54'
+      - '🇫🇮 FI | 🟢 | vless | @NamiraConfigs | 50'
 
 rules:
   - IP-CIDR,127.0.0.1/32,DIRECT,no-resolve

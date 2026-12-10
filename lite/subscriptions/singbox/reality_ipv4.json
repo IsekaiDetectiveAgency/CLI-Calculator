@@ -105,14 +105,14 @@
             "type": "selector",
             "outbounds": [
                 "URL-TEST",
-                "🇸🇨 SC | 🟢 | vless | @NamiraConfigs | 49"
+                "🇫🇮 FI | 🟢 | vless | @NamiraConfigs | 50"
             ]
         },
         {
             "tag": "URL-TEST",
             "type": "urltest",
             "outbounds": [
-                "🇸🇨 SC | 🟢 | vless | @NamiraConfigs | 49"
+                "🇫🇮 FI | 🟢 | vless | @NamiraConfigs | 50"
             ],
             "url": "https://www.gstatic.com/generate_204",
             "interval": "3m",
@@ -135,30 +135,26 @@
             "type": "dns"
         },
         {
-            "tag": "🇸🇨 SC | 🟢 | vless | @NamiraConfigs | 49",
+            "tag": "🇫🇮 FI | 🟢 | vless | @NamiraConfigs | 50",
             "type": "vless",
-            "server": "196.245.153.92",
-            "server_port": 443,
-            "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
+            "server": "109.122.195.183",
+            "server_port": 25565,
+            "uuid": "06fcc3c9-1853-4eaa-8ba4-de6b9a798939",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "717252g.nl8.h1clayd.click",
+                "server_name": "www.pinterest.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "ios"
+                    "fingerprint": null
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU",
-                    "short_id": "d3bd772514c87d28"
+                    "public_key": "SH1_0D6JE-K7bwRHK8vQGfFWv19R9vTH9IBrFm-VfWo",
+                    "short_id": "fdf99d671c6af0"
                 }
-            },
-            "transport": {
-                "type": "grpc",
-                "service_name": "204adda7e3da"
             }
         }
     ],
