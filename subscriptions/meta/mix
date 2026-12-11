@@ -17,9 +17,9 @@ dns:
   nameserver: [8.8.4.4, 1.0.0.1, "https://1.0.0.1/dns-query"]
 
 proxies:
-  - {"name":"🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 49","type":"vless","server":"x1.sky-line.ir","port":1207,"uuid":"a6fd3ff6-a1c8-434d-9d60-0f5023e28050","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"www.hetzner.com","flow":"xtls-rprx-vision","reality-opts":{"public-key":"rkL_mbU3po3t6HzPV7Ya2I6nLZ8MIwkpv92ukf-k32o","short-id":"664547eb567326e9"}}
-  - {"name":"🇦🇱 AL | 🟢 | vless | @NamiraConfigs | 50","type":"vless","server":"144.31.129.48","port":443,"uuid":"991a2857-4944-42d7-b5da-cd62e102efee","tls":true,"network":"tcp","client-fingerprint":"firefox","udp":true,"servername":"fi1.s812331.shop","flow":"xtls-rprx-vision","reality-opts":{"public-key":"Eu9Z6KZECXrwDMXBiNritZRaAR-O62AyOEh5_w-8xHE","short-id":"e5853a24e1dcb789"}}
-  - {"name":"🇫🇷 FR | 🟢 | trojan | @NamiraConfigs | 51","type":"trojan","server":"panel.jeprost.ir","port":2097,"password":"862c6b3f8bff4451b9259464dfc51376","skip-cert-verify":false}
+  - {"name":"🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 48","type":"vless","server":"18.173.205.64","port":443,"uuid":"c3a8fe3a-5203-44dd-b301-28815e71dcf6","tls":true,"network":"ws","client-fingerprint":"chrome","udp":true,"servername":"d3hyb2kq2ef9jr.cloudfront.net","ws-opts":{"path":"/","headers":{"Host":"d3hyb2kq2ef9jr.cloudfront.net"}}}
+  - {"name":"🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 49","type":"vless","server":"gcore.best-cloud.ir","port":443,"uuid":"c14f19c6-5bd9-4dcb-bcbd-00602bce555b","tls":true,"network":"xhttp","client-fingerprint":"chrome","udp":true,"servername":"portal.gcore.com"}
+  - {"name":"🇫🇷 FR | 🟢 | trojan | @NamiraConfigs | 51","type":"trojan","server":"panel.jeprost.ir","port":2097,"password":"72c40b2f2d2746d3b4f793767d441c73","skip-cert-verify":false}
 
 rule-providers:
   ir_domains:
@@ -50,8 +50,8 @@ proxy-groups:
     interval: 300
     tolerance: 50 
     proxies:
+      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 48'
       - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 49'
-      - '🇦🇱 AL | 🟢 | vless | @NamiraConfigs | 50'
       - '🇫🇷 FR | 🟢 | trojan | @NamiraConfigs | 51'
 
   - name: 📉 Fallback
@@ -59,15 +59,15 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies:
+      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 48'
       - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 49'
-      - '🇦🇱 AL | 🟢 | vless | @NamiraConfigs | 50'
       - '🇫🇷 FR | 🟢 | trojan | @NamiraConfigs | 51'
       
   - name: All-Proxies
     type: select
     proxies:
+      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 48'
       - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 49'
-      - '🇦🇱 AL | 🟢 | vless | @NamiraConfigs | 50'
       - '🇫🇷 FR | 🟢 | trojan | @NamiraConfigs | 51'
 
 rules:

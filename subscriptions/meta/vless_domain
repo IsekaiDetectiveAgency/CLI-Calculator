@@ -17,7 +17,7 @@ dns:
   nameserver: [8.8.4.4, 1.0.0.1, "https://1.0.0.1/dns-query"]
 
 proxies:
-  - {"name":"🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 49","type":"vless","server":"x1.sky-line.ir","port":1207,"uuid":"a6fd3ff6-a1c8-434d-9d60-0f5023e28050","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"www.hetzner.com","flow":"xtls-rprx-vision","reality-opts":{"public-key":"rkL_mbU3po3t6HzPV7Ya2I6nLZ8MIwkpv92ukf-k32o","short-id":"664547eb567326e9"}}
+  - {"name":"🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 49","type":"vless","server":"gcore.best-cloud.ir","port":443,"uuid":"c14f19c6-5bd9-4dcb-bcbd-00602bce555b","tls":true,"network":"xhttp","client-fingerprint":"chrome","udp":true,"servername":"portal.gcore.com"}
 
 rule-providers:
   ir_domains:

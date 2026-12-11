@@ -105,14 +105,14 @@
             "type": "selector",
             "outbounds": [
                 "URL-TEST",
-                "🇧🇿 BZ | 🟢 | vless | @NamiraConfigs | 53"
+                "🇫🇷 FR | 🟢 | trojan | @NamiraConfigs | 51"
             ]
         },
         {
             "tag": "URL-TEST",
             "type": "urltest",
             "outbounds": [
-                "🇧🇿 BZ | 🟢 | vless | @NamiraConfigs | 53"
+                "🇫🇷 FR | 🟢 | trojan | @NamiraConfigs | 51"
             ],
             "url": "https://www.gstatic.com/generate_204",
             "interval": "3m",
@@ -135,29 +135,11 @@
             "type": "dns"
         },
         {
-            "tag": "🇧🇿 BZ | 🟢 | vless | @NamiraConfigs | 53",
-            "type": "vless",
-            "server": "45.131.209.127",
-            "server_port": 443,
-            "uuid": "50414e45-4c5f-5a45-5553-548f3d923efa",
-            "flow": "",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "j8zyajexutxs.gdzliieyu01s.workers.dev",
-                "insecure": true,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                }
-            },
-            "transport": {
-                "type": "ws",
-                "path": "/stream/PANEL_ZEUS/548f3d923efa/loc-0",
-                "headers": {
-                    "Host": "j8zyajexutxs.gdzliieyu01s.workers.dev"
-                }
-            }
+            "tag": "🇫🇷 FR | 🟢 | trojan | @NamiraConfigs | 51",
+            "type": "trojan",
+            "server": "panel.jeprost.ir",
+            "server_port": 2097,
+            "password": "72c40b2f2d2746d3b4f793767d441c73"
         }
     ],
     "route": {
