@@ -9,13 +9,12 @@ enhanced-mode-by-rule = true
 
 [Proxy]
 DIRECT = direct
-🇸🇪 SE | 🟢 | trojan | @NamiraConfigs | 49 = trojan, xuipanel.ahbpanel.ir, 21001, password = DYoBmr7B2oYVnRqqGgj059BP+qvqHSzAEUVYrSzkAjY=, skip-cert-verify = false
-🇩🇪 DE | 🟢 | trojan | @NamiraConfigs | 50 = trojan, 272727-uwbsbshsusu-2880000000.kafsh-topakin.ir, 24538, password = bcLXVPMMnH, skip-cert-verify = false
+🇺🇸 US | 🟢 | trojan | @NamiraConfigs | 48 = trojan, sclass-c2.catcat321.com, 20003, password = ca71cf46-cebd-42f1-8c1f-42f60dac6246, skip-cert-verify = false
 
 [Proxy Group]
-PSG-MANUAL = select, PSG-AUTO, PSG-FALLBACK, 🇸🇪 SE | 🟢 | trojan | @NamiraConfigs | 49, 🇩🇪 DE | 🟢 | trojan | @NamiraConfigs | 50
-PSG-AUTO = url-test, 🇸🇪 SE | 🟢 | trojan | @NamiraConfigs | 49, 🇩🇪 DE | 🟢 | trojan | @NamiraConfigs | 50
-PSG-FALLBACK = fallback, 🇸🇪 SE | 🟢 | trojan | @NamiraConfigs | 49, 🇩🇪 DE | 🟢 | trojan | @NamiraConfigs | 50
+PSG-MANUAL = select, PSG-AUTO, PSG-FALLBACK, 🇺🇸 US | 🟢 | trojan | @NamiraConfigs | 48
+PSG-AUTO = url-test, 🇺🇸 US | 🟢 | trojan | @NamiraConfigs | 48
+PSG-FALLBACK = fallback, 🇺🇸 US | 🟢 | trojan | @NamiraConfigs | 48
 
 [Rule]
 GEOIP,IR,DIRECT

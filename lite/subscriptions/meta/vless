@@ -17,7 +17,7 @@ dns:
   nameserver: [8.8.4.4, 1.0.0.1, "https://1.0.0.1/dns-query"]
 
 proxies:
-  - {"name":"🇫🇮 FI | 🟢 | vless | @NamiraConfigs | 52","type":"vless","server":"h59o62bt0uo.country-39.de-nfast.com","port":443,"uuid":"f43e68bd-d1ac-4c06-9b6f-dd1fb881a061","tls":true,"network":"tcp","client-fingerprint":"qq","udp":true,"servername":"fi.olonhotablegame.ru","flow":"xtls-rprx-vision","reality-opts":{"public-key":"-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw","short-id":"50"}}
+  - {"name":"🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 50","type":"vless","server":"goodpanelfast.subpannelfast.site","port":8443,"uuid":"ad4f0622-1bfb-475a-8191-38c0fbe67e07","tls":true,"network":"grpc","client-fingerprint":"chrome","udp":true,"servername":"goodpanelfast.subpannelfast.site","grpc-opts":{"grpc-service-name":"grpc"}}
 
 rule-providers:
   ir_domains:
@@ -48,19 +48,19 @@ proxy-groups:
     interval: 300
     tolerance: 50 
     proxies:
-      - '🇫🇮 FI | 🟢 | vless | @NamiraConfigs | 52'
+      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 50'
 
   - name: 📉 Fallback
     type: fallback
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies:
-      - '🇫🇮 FI | 🟢 | vless | @NamiraConfigs | 52'
+      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 50'
       
   - name: All-Proxies
     type: select
     proxies:
-      - '🇫🇮 FI | 🟢 | vless | @NamiraConfigs | 52'
+      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 50'
 
 rules:
   - IP-CIDR,127.0.0.1/32,DIRECT,no-resolve
