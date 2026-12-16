@@ -105,14 +105,14 @@
             "type": "selector",
             "outbounds": [
                 "URL-TEST",
-                "🇫🇮 FI | 🟢 | vless | @NamiraConfigs | 52"
+                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 52"
             ]
         },
         {
             "tag": "URL-TEST",
             "type": "urltest",
             "outbounds": [
-                "🇫🇮 FI | 🟢 | vless | @NamiraConfigs | 52"
+                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 52"
             ],
             "url": "https://www.gstatic.com/generate_204",
             "interval": "3m",
@@ -135,25 +135,25 @@
             "type": "dns"
         },
         {
-            "tag": "🇫🇮 FI | 🟢 | vless | @NamiraConfigs | 52",
+            "tag": "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 52",
             "type": "vless",
-            "server": "h59o62bt0uo.country-39.de-nfast.com",
-            "server_port": 443,
-            "uuid": "f43e68bd-d1ac-4c06-9b6f-dd1fb881a061",
+            "server": "gormesabzi.jafarghasemiturkk.ir",
+            "server_port": 8080,
+            "uuid": "1ea86880-a42a-4aa5-a8c7-7365596ce932",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "fi.olonhotablegame.ru",
+                "server_name": "www.cloudflare.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "qq"
+                    "fingerprint": "chrome"
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw",
-                    "short_id": "50"
+                    "public_key": "TIdh1S4dJGGurVVbUSUn935zr2eVH7VKVxN90GBbC3k",
+                    "short_id": "165901123375ee36"
                 }
             }
         }
