@@ -105,14 +105,14 @@
             "type": "selector",
             "outbounds": [
                 "URL-TEST",
-                "🇳🇱 NL | 🔴 | vless | @NamiraConfigs | 54"
+                "🇹🇷 TR | 🟢 | vless | @NamiraConfigs | 49"
             ]
         },
         {
             "tag": "URL-TEST",
             "type": "urltest",
             "outbounds": [
-                "🇳🇱 NL | 🔴 | vless | @NamiraConfigs | 54"
+                "🇹🇷 TR | 🟢 | vless | @NamiraConfigs | 49"
             ],
             "url": "https://www.gstatic.com/generate_204",
             "interval": "3m",
@@ -135,13 +135,27 @@
             "type": "dns"
         },
         {
-            "tag": "🇳🇱 NL | 🔴 | vless | @NamiraConfigs | 54",
+            "tag": "🇹🇷 TR | 🟢 | vless | @NamiraConfigs | 49",
             "type": "vless",
-            "server": "no.krypton.info.tr",
-            "server_port": 1111,
-            "uuid": "91fecfe5-2b9e-4f65-96a3-ba5fc816be51",
-            "flow": "",
-            "packet_encoding": "xudp"
+            "server": "tr2.devmixa.ir",
+            "server_port": 8443,
+            "uuid": "b9ec45d9-0e0e-41e7-9807-937eebe982fd",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "aparat.com",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "MYeG5kHdzNLE4aQzoO84NL_x0W2NC-voYGUTi1sO93s",
+                    "short_id": "866620a6c222c04c"
+                }
+            }
         }
     ],
     "route": {
