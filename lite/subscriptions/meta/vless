@@ -17,7 +17,7 @@ dns:
   nameserver: [8.8.4.4, 1.0.0.1, "https://1.0.0.1/dns-query"]
 
 proxies:
-  - {"name":"🇹🇷 TR | 🟢 | vless | @NamiraConfigs | 49","type":"vless","server":"tr2.devmixa.ir","port":8443,"uuid":"b9ec45d9-0e0e-41e7-9807-937eebe982fd","tls":true,"network":"xhttp","client-fingerprint":"chrome","udp":true,"servername":"aparat.com","reality-opts":{"public-key":"MYeG5kHdzNLE4aQzoO84NL_x0W2NC-voYGUTi1sO93s","short-id":"866620a6c222c04c"}}
+  - {"name":"🇮🇶 IQ | 🟢 | vless | @NamiraConfigs | 50","type":"vless","server":"mail51.hotservice.icu","port":443,"uuid":"c442e9d0-aff6-491d-ab85-9ed154461b81","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"mail51.hotservice.icu","flow":"xtls-rprx-vision","reality-opts":{"public-key":"A9mhYJj8zv39o_9q57D8wd1nVYJhLjFhVCkSqE_U-1E","short-id":"736f2394"}}
 
 rule-providers:
   ir_domains:
@@ -48,19 +48,19 @@ proxy-groups:
     interval: 300
     tolerance: 50 
     proxies:
-      - '🇹🇷 TR | 🟢 | vless | @NamiraConfigs | 49'
+      - '🇮🇶 IQ | 🟢 | vless | @NamiraConfigs | 50'
 
   - name: 📉 Fallback
     type: fallback
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies:
-      - '🇹🇷 TR | 🟢 | vless | @NamiraConfigs | 49'
+      - '🇮🇶 IQ | 🟢 | vless | @NamiraConfigs | 50'
       
   - name: All-Proxies
     type: select
     proxies:
-      - '🇹🇷 TR | 🟢 | vless | @NamiraConfigs | 49'
+      - '🇮🇶 IQ | 🟢 | vless | @NamiraConfigs | 50'
 
 rules:
   - IP-CIDR,127.0.0.1/32,DIRECT,no-resolve

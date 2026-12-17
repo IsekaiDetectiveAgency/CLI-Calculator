@@ -105,14 +105,14 @@
             "type": "selector",
             "outbounds": [
                 "URL-TEST",
-                "🇹🇷 TR | 🟢 | vless | @NamiraConfigs | 49"
+                "🇮🇶 IQ | 🟢 | vless | @NamiraConfigs | 50"
             ]
         },
         {
             "tag": "URL-TEST",
             "type": "urltest",
             "outbounds": [
-                "🇹🇷 TR | 🟢 | vless | @NamiraConfigs | 49"
+                "🇮🇶 IQ | 🟢 | vless | @NamiraConfigs | 50"
             ],
             "url": "https://www.gstatic.com/generate_204",
             "interval": "3m",
@@ -135,16 +135,16 @@
             "type": "dns"
         },
         {
-            "tag": "🇹🇷 TR | 🟢 | vless | @NamiraConfigs | 49",
+            "tag": "🇮🇶 IQ | 🟢 | vless | @NamiraConfigs | 50",
             "type": "vless",
-            "server": "tr2.devmixa.ir",
-            "server_port": 8443,
-            "uuid": "b9ec45d9-0e0e-41e7-9807-937eebe982fd",
+            "server": "mail51.hotservice.icu",
+            "server_port": 443,
+            "uuid": "c442e9d0-aff6-491d-ab85-9ed154461b81",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "aparat.com",
+                "server_name": "mail51.hotservice.icu",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
@@ -152,8 +152,8 @@
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "MYeG5kHdzNLE4aQzoO84NL_x0W2NC-voYGUTi1sO93s",
-                    "short_id": "866620a6c222c04c"
+                    "public_key": "A9mhYJj8zv39o_9q57D8wd1nVYJhLjFhVCkSqE_U-1E",
+                    "short_id": "736f2394"
                 }
             }
         }
