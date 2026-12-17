@@ -105,14 +105,14 @@
             "type": "selector",
             "outbounds": [
                 "URL-TEST",
-                "❔ XX | 🟢 | vless | @NamiraConfigs | 51"
+                "🇺🇸 US | 🟢 | trojan | @NamiraConfigs | 50"
             ]
         },
         {
             "tag": "URL-TEST",
             "type": "urltest",
             "outbounds": [
-                "❔ XX | 🟢 | vless | @NamiraConfigs | 51"
+                "🇺🇸 US | 🟢 | trojan | @NamiraConfigs | 50"
             ],
             "url": "https://www.gstatic.com/generate_204",
             "interval": "3m",
@@ -135,25 +135,25 @@
             "type": "dns"
         },
         {
-            "tag": "❔ XX | 🟢 | vless | @NamiraConfigs | 51",
-            "type": "vless",
-            "server": "fi-151-gfl2.exibit-star.site",
+            "tag": "🇺🇸 US | 🟢 | trojan | @NamiraConfigs | 50",
+            "type": "trojan",
+            "server": "knz9lvezu0ds.mooiieenn.workers.dev",
             "server_port": 443,
-            "uuid": "1a8cc0eb-42e0-4ab1-a75a-1a94e387acb0",
-            "flow": "xtls-rprx-vision",
-            "packet_encoding": "xudp",
+            "password": "50414e45-4c5f-5a45-5553-0bc3065943fb",
             "tls": {
                 "enabled": true,
-                "server_name": "fi-151-gfl2.exibit-star.site",
+                "server_name": "knz9lvezu0ds.mooiieenn.workers.dev",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "firefox"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "BM1QtPHiIPc2-H-gnvY-vF8vFX4BYBM1IFwk5kiLfFY",
-                    "short_id": "36106294c93eef6c"
+                    "fingerprint": "chrome"
+                }
+            },
+            "transport": {
+                "type": "ws",
+                "path": "/stream/PANEL_ZEUS/0bc3065943fb",
+                "headers": {
+                    "Host": "knz9lvezu0ds.mooiieenn.workers.dev"
                 }
             }
         }
