@@ -17,8 +17,8 @@ dns:
   nameserver: [8.8.4.4, 1.0.0.1, "https://1.0.0.1/dns-query"]
 
 proxies:
-  - {"name":"🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 50","type":"vless","server":"nl.velqarion.ir","port":25149,"uuid":"8d792dd0-c846-42e6-9d82-e586ce2352a9","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"www.pgroup.com","reality-opts":{"public-key":"1dr24kQb9N_nI0_njgAgl5e0HspkVAlWSmRQOWaYjHc","short-id":"aa"}}
-  - {"name":"🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 54","type":"vless","server":"gormesabzi.jafarghasemiturkk.ir","port":8080,"uuid":"1ea86880-a42a-4aa5-a8c7-7365596ce932","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"beta.www.cloudflare.com","flow":"xtls-rprx-vision","reality-opts":{"public-key":"TIdh1S4dJGGurVVbUSUn935zr2eVH7VKVxN90GBbC3k","short-id":"02b5f434b264"}}
+  - {"name":"🇺🇸 US | 🟢 | vless | @NamiraConfigs | 49","type":"vless","server":"openai.com","port":443,"uuid":"d985d8b3-0000-4000-8000-db8cd8b12dd8","tls":true,"network":"ws","client-fingerprint":"chrome","udp":true,"servername":"turbo-sky-260.boomshakalalalallalalalalala.workers.dev","ws-opts":{"path":"/مسیر-اشتراک?proxyip=proxyip.cmliussss.net","headers":{"Host":"turbo-sky-260.boomshakalalalallalalalalala.workers.dev"}}}
+  - {"name":"❔ XX | 🟢 | vless | @NamiraConfigs | 51","type":"vless","server":"fi-151-gfl2.exibit-star.site","port":443,"uuid":"1a8cc0eb-42e0-4ab1-a75a-1a94e387acb0","tls":true,"network":"tcp","client-fingerprint":"firefox","udp":true,"servername":"fi-151-gfl2.exibit-star.site","flow":"xtls-rprx-vision","reality-opts":{"public-key":"BM1QtPHiIPc2-H-gnvY-vF8vFX4BYBM1IFwk5kiLfFY","short-id":"36106294c93eef6c"}}
 
 rule-providers:
   ir_domains:
@@ -49,22 +49,22 @@ proxy-groups:
     interval: 300
     tolerance: 50 
     proxies:
-      - '🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 50'
-      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 54'
+      - '🇺🇸 US | 🟢 | vless | @NamiraConfigs | 49'
+      - '❔ XX | 🟢 | vless | @NamiraConfigs | 51'
 
   - name: 📉 Fallback
     type: fallback
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies:
-      - '🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 50'
-      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 54'
+      - '🇺🇸 US | 🟢 | vless | @NamiraConfigs | 49'
+      - '❔ XX | 🟢 | vless | @NamiraConfigs | 51'
       
   - name: All-Proxies
     type: select
     proxies:
-      - '🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 50'
-      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 54'
+      - '🇺🇸 US | 🟢 | vless | @NamiraConfigs | 49'
+      - '❔ XX | 🟢 | vless | @NamiraConfigs | 51'
 
 rules:
   - IP-CIDR,127.0.0.1/32,DIRECT,no-resolve
