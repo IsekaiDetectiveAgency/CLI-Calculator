@@ -9,12 +9,12 @@ enhanced-mode-by-rule = true
 
 [Proxy]
 DIRECT = direct
-🇫🇷 FR | 🟢 | trojan | @NamiraConfigs | 49 = trojan, 136.176.67.243, 8443, password = 3T6zSwr1A1RXU-ym8BNd-wjRBm5KPV, skip-cert-verify = false
+🇺🇸 US | 🟢 | trojan | @NamiraConfigs | 52 = trojan, 104.18.43.174, 443, password = xhl549341, skip-cert-verify = false
 
 [Proxy Group]
-PSG-MANUAL = select, PSG-AUTO, PSG-FALLBACK, 🇫🇷 FR | 🟢 | trojan | @NamiraConfigs | 49
-PSG-AUTO = url-test, 🇫🇷 FR | 🟢 | trojan | @NamiraConfigs | 49
-PSG-FALLBACK = fallback, 🇫🇷 FR | 🟢 | trojan | @NamiraConfigs | 49
+PSG-MANUAL = select, PSG-AUTO, PSG-FALLBACK, 🇺🇸 US | 🟢 | trojan | @NamiraConfigs | 52
+PSG-AUTO = url-test, 🇺🇸 US | 🟢 | trojan | @NamiraConfigs | 52
+PSG-FALLBACK = fallback, 🇺🇸 US | 🟢 | trojan | @NamiraConfigs | 52
 
 [Rule]
 GEOIP,IR,DIRECT

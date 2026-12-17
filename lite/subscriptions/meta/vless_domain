@@ -17,7 +17,7 @@ dns:
   nameserver: [8.8.4.4, 1.0.0.1, "https://1.0.0.1/dns-query"]
 
 proxies:
-  - {"name":"🇹🇷 TR | 🟢 | vless | @NamiraConfigs | 54","type":"vless","server":"6eceedt.tr2.safetunn.shop","port":443,"uuid":"45e66283-51ea-4184-8104-bef27b73b989","tls":true,"network":"tcp","client-fingerprint":null,"udp":true,"servername":"6eceedt.tr2.safetunn.shop","flow":"xtls-rprx-vision","reality-opts":{"public-key":"oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY","short-id":"35743ad235e9b7aa"}}
+  - {"name":"🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 54","type":"vless","server":"gormesabzi.jafarghasemiturkk.ir","port":8080,"uuid":"1ea86880-a42a-4aa5-a8c7-7365596ce932","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"beta.www.cloudflare.com","flow":"xtls-rprx-vision","reality-opts":{"public-key":"TIdh1S4dJGGurVVbUSUn935zr2eVH7VKVxN90GBbC3k","short-id":"02b5f434b264"}}
 
 rule-providers:
   ir_domains:
@@ -48,19 +48,19 @@ proxy-groups:
     interval: 300
     tolerance: 50 
     proxies:
-      - '🇹🇷 TR | 🟢 | vless | @NamiraConfigs | 54'
+      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 54'
 
   - name: 📉 Fallback
     type: fallback
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies:
-      - '🇹🇷 TR | 🟢 | vless | @NamiraConfigs | 54'
+      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 54'
       
   - name: All-Proxies
     type: select
     proxies:
-      - '🇹🇷 TR | 🟢 | vless | @NamiraConfigs | 54'
+      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 54'
 
 rules:
   - IP-CIDR,127.0.0.1/32,DIRECT,no-resolve

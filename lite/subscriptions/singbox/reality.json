@@ -105,14 +105,14 @@
             "type": "selector",
             "outbounds": [
                 "URL-TEST",
-                "🇹🇷 TR | 🟢 | vless | @NamiraConfigs | 54"
+                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 54"
             ]
         },
         {
             "tag": "URL-TEST",
             "type": "urltest",
             "outbounds": [
-                "🇹🇷 TR | 🟢 | vless | @NamiraConfigs | 54"
+                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 54"
             ],
             "url": "https://www.gstatic.com/generate_204",
             "interval": "3m",
@@ -135,25 +135,25 @@
             "type": "dns"
         },
         {
-            "tag": "🇹🇷 TR | 🟢 | vless | @NamiraConfigs | 54",
+            "tag": "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 54",
             "type": "vless",
-            "server": "6eceedt.tr2.safetunn.shop",
-            "server_port": 443,
-            "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
+            "server": "gormesabzi.jafarghasemiturkk.ir",
+            "server_port": 8080,
+            "uuid": "1ea86880-a42a-4aa5-a8c7-7365596ce932",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "6eceedt.tr2.safetunn.shop",
+                "server_name": "beta.www.cloudflare.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": null
+                    "fingerprint": "chrome"
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY",
-                    "short_id": "35743ad235e9b7aa"
+                    "public_key": "TIdh1S4dJGGurVVbUSUn935zr2eVH7VKVxN90GBbC3k",
+                    "short_id": "02b5f434b264"
                 }
             }
         }
