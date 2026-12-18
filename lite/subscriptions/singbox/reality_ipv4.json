@@ -105,14 +105,14 @@
             "type": "selector",
             "outbounds": [
                 "URL-TEST",
-                "🇫🇮 FI | 🟢 | vless | @NamiraConfigs | 50"
+                "🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 51"
             ]
         },
         {
             "tag": "URL-TEST",
             "type": "urltest",
             "outbounds": [
-                "🇫🇮 FI | 🟢 | vless | @NamiraConfigs | 50"
+                "🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 51"
             ],
             "url": "https://www.gstatic.com/generate_204",
             "interval": "3m",
@@ -135,25 +135,25 @@
             "type": "dns"
         },
         {
-            "tag": "🇫🇮 FI | 🟢 | vless | @NamiraConfigs | 50",
+            "tag": "🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 51",
             "type": "vless",
-            "server": "109.122.195.183",
-            "server_port": 25565,
-            "uuid": "06fcc3c9-1853-4eaa-8ba4-de6b9a798939",
+            "server": "199.195.198.44",
+            "server_port": 443,
+            "uuid": "89fe9fc2-c19b-5a13-ac5d-13edc7a408e8",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "www.pinterest.com",
+                "server_name": "gateway.icloud.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": null
+                    "fingerprint": "chrome"
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "SH1_0D6JE-K7bwRHK8vQGfFWv19R9vTH9IBrFm-VfWo",
-                    "short_id": "fdf99d671c6af0"
+                    "public_key": "pU6GeeLYaSzkwHX9DYSsXoCOKqxwNW516OqWC51EAFE",
+                    "short_id": "7c5ccad252201846"
                 }
             }
         }

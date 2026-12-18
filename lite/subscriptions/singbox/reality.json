@@ -105,14 +105,14 @@
             "type": "selector",
             "outbounds": [
                 "URL-TEST",
-                "🇮🇹 IT | 🟢 | vless | @NamiraConfigs | 49"
+                "🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 51"
             ]
         },
         {
             "tag": "URL-TEST",
             "type": "urltest",
             "outbounds": [
-                "🇮🇹 IT | 🟢 | vless | @NamiraConfigs | 49"
+                "🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 51"
             ],
             "url": "https://www.gstatic.com/generate_204",
             "interval": "3m",
@@ -135,25 +135,25 @@
             "type": "dns"
         },
         {
-            "tag": "🇮🇹 IT | 🟢 | vless | @NamiraConfigs | 49",
+            "tag": "🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 51",
             "type": "vless",
-            "server": "0dbe20t.pl9.pellwick.top",
+            "server": "199.195.198.44",
             "server_port": 443,
-            "uuid": "cd4d6821-8096-4f63-b853-9e587d72dadc",
+            "uuid": "89fe9fc2-c19b-5a13-ac5d-13edc7a408e8",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "0dbe20t.pl9.pellwick.top",
+                "server_name": "gateway.icloud.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "firefox"
+                    "fingerprint": "chrome"
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "NZUxn8OHbUou4yBh1fE0XN1F2n6qjxYRh0P1AvUtDhM",
-                    "short_id": "a0b179dd8354b7b2"
+                    "public_key": "pU6GeeLYaSzkwHX9DYSsXoCOKqxwNW516OqWC51EAFE",
+                    "short_id": "7c5ccad252201846"
                 }
             }
         }
