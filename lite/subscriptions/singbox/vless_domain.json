@@ -105,14 +105,14 @@
             "type": "selector",
             "outbounds": [
                 "URL-TEST",
-                "🇮🇹 IT | 🟢 | vless | @NamiraConfigs | 49"
+                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 52"
             ]
         },
         {
             "tag": "URL-TEST",
             "type": "urltest",
             "outbounds": [
-                "🇮🇹 IT | 🟢 | vless | @NamiraConfigs | 49"
+                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 52"
             ],
             "url": "https://www.gstatic.com/generate_204",
             "interval": "3m",
@@ -135,25 +135,25 @@
             "type": "dns"
         },
         {
-            "tag": "🇮🇹 IT | 🟢 | vless | @NamiraConfigs | 49",
+            "tag": "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 52",
             "type": "vless",
-            "server": "0dbe20t.pl9.pellwick.top",
+            "server": "tm.onyx-virtual.ir",
             "server_port": 443,
-            "uuid": "cd4d6821-8096-4f63-b853-9e587d72dadc",
+            "uuid": "67469d55-2d26-42a0-992b-1865932f91ec",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "0dbe20t.pl9.pellwick.top",
+                "server_name": "www.hetzner.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "firefox"
+                    "fingerprint": "chrome"
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "NZUxn8OHbUou4yBh1fE0XN1F2n6qjxYRh0P1AvUtDhM",
-                    "short_id": "a0b179dd8354b7b2"
+                    "public_key": "NG00hb2Ld0QT8VuLMIG-JYpE0KFylM4wnBHtomh2vXk",
+                    "short_id": "fcc47a02030a5e99"
                 }
             }
         }

@@ -17,7 +17,7 @@ dns:
   nameserver: [8.8.4.4, 1.0.0.1, "https://1.0.0.1/dns-query"]
 
 proxies:
-  - {"name":"🇮🇹 IT | 🟢 | vless | @NamiraConfigs | 49","type":"vless","server":"0dbe20t.pl9.pellwick.top","port":443,"uuid":"cd4d6821-8096-4f63-b853-9e587d72dadc","tls":true,"network":"tcp","client-fingerprint":"firefox","udp":true,"servername":"0dbe20t.pl9.pellwick.top","reality-opts":{"public-key":"NZUxn8OHbUou4yBh1fE0XN1F2n6qjxYRh0P1AvUtDhM","short-id":"a0b179dd8354b7b2"}}
+  - {"name":"🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 52","type":"vless","server":"tm.onyx-virtual.ir","port":443,"uuid":"67469d55-2d26-42a0-992b-1865932f91ec","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"www.hetzner.com","flow":"xtls-rprx-vision","reality-opts":{"public-key":"NG00hb2Ld0QT8VuLMIG-JYpE0KFylM4wnBHtomh2vXk","short-id":"fcc47a02030a5e99"}}
 
 rule-providers:
   ir_domains:
@@ -48,19 +48,19 @@ proxy-groups:
     interval: 300
     tolerance: 50 
     proxies:
-      - '🇮🇹 IT | 🟢 | vless | @NamiraConfigs | 49'
+      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 52'
 
   - name: 📉 Fallback
     type: fallback
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies:
-      - '🇮🇹 IT | 🟢 | vless | @NamiraConfigs | 49'
+      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 52'
       
   - name: All-Proxies
     type: select
     proxies:
-      - '🇮🇹 IT | 🟢 | vless | @NamiraConfigs | 49'
+      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 52'
 
 rules:
   - IP-CIDR,127.0.0.1/32,DIRECT,no-resolve
