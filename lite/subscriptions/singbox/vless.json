@@ -105,14 +105,14 @@
             "type": "selector",
             "outbounds": [
                 "URL-TEST",
-                "🇮🇹 IT | 🟢 | vless | @NamiraConfigs | 49"
+                "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 49"
             ]
         },
         {
             "tag": "URL-TEST",
             "type": "urltest",
             "outbounds": [
-                "🇮🇹 IT | 🟢 | vless | @NamiraConfigs | 49"
+                "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 49"
             ],
             "url": "https://www.gstatic.com/generate_204",
             "interval": "3m",
@@ -135,25 +135,27 @@
             "type": "dns"
         },
         {
-            "tag": "🇮🇹 IT | 🟢 | vless | @NamiraConfigs | 49",
+            "tag": "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 49",
             "type": "vless",
-            "server": "0dbe20t.pl9.pellwick.top",
-            "server_port": 443,
-            "uuid": "cd4d6821-8096-4f63-b853-9e587d72dadc",
-            "flow": "xtls-rprx-vision",
+            "server": "104.19.52.70",
+            "server_port": 8443,
+            "uuid": "fceb3200-2516-47d2-8e28-d04ecde9427a",
+            "flow": "",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "0dbe20t.pl9.pellwick.top",
+                "server_name": "104.19.52.70",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "firefox"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "NZUxn8OHbUou4yBh1fE0XN1F2n6qjxYRh0P1AvUtDhM",
-                    "short_id": "a0b179dd8354b7b2"
+                    "fingerprint": "chrome"
+                }
+            },
+            "transport": {
+                "type": "ws",
+                "path": "/fp=chrome",
+                "headers": {
+                    "Host": "104.19.52.70"
                 }
             }
         }
