@@ -17,7 +17,7 @@ dns:
   nameserver: [8.8.4.4, 1.0.0.1, "https://1.0.0.1/dns-query"]
 
 proxies:
-  - {"name":"❔ XX | 🟢 | vless | @NamiraConfigs | 51","type":"vless","server":"fi-151-gfl2.exibit-star.site","port":443,"uuid":"1a8cc0eb-42e0-4ab1-a75a-1a94e387acb0","tls":true,"network":"tcp","client-fingerprint":"firefox","udp":true,"servername":"fi-151-gfl2.exibit-star.site","flow":"xtls-rprx-vision","reality-opts":{"public-key":"BM1QtPHiIPc2-H-gnvY-vF8vFX4BYBM1IFwk5kiLfFY","short-id":"36106294c93eef6c"}}
+  - {"name":"🇮🇹 IT | 🟢 | vless | @NamiraConfigs | 49","type":"vless","server":"0dbe20t.pl9.pellwick.top","port":443,"uuid":"cd4d6821-8096-4f63-b853-9e587d72dadc","tls":true,"network":"tcp","client-fingerprint":"firefox","udp":true,"servername":"0dbe20t.pl9.pellwick.top","reality-opts":{"public-key":"NZUxn8OHbUou4yBh1fE0XN1F2n6qjxYRh0P1AvUtDhM","short-id":"a0b179dd8354b7b2"}}
 
 rule-providers:
   ir_domains:
@@ -48,19 +48,19 @@ proxy-groups:
     interval: 300
     tolerance: 50 
     proxies:
-      - '❔ XX | 🟢 | vless | @NamiraConfigs | 51'
+      - '🇮🇹 IT | 🟢 | vless | @NamiraConfigs | 49'
 
   - name: 📉 Fallback
     type: fallback
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies:
-      - '❔ XX | 🟢 | vless | @NamiraConfigs | 51'
+      - '🇮🇹 IT | 🟢 | vless | @NamiraConfigs | 49'
       
   - name: All-Proxies
     type: select
     proxies:
-      - '❔ XX | 🟢 | vless | @NamiraConfigs | 51'
+      - '🇮🇹 IT | 🟢 | vless | @NamiraConfigs | 49'
 
 rules:
   - IP-CIDR,127.0.0.1/32,DIRECT,no-resolve
