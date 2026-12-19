@@ -17,8 +17,7 @@ dns:
   nameserver: [8.8.4.4, 1.0.0.1, "https://1.0.0.1/dns-query"]
 
 proxies:
-  - {"name":"🇧🇪 BE | 🟢 | vless | @NamiraConfigs | 49","type":"vless","server":"82.152.192.208","port":52014,"uuid":"652c1a22-1b2a-42f0-8b01-16de5ca99da3","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"cloudflare.com","flow":"xtls-rprx-vision","reality-opts":{"public-key":"JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s","short-id":"d4b7e8c1a9f2b3e5"}}
-  - {"name":"🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 50","type":"vless","server":"64.204.147.16","port":52014,"uuid":"652c1a22-1b2a-42f0-8b01-16de5ca99da3","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"cloudflare.com","flow":"xtls-rprx-vision","reality-opts":{"public-key":"JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s","short-id":"d4b7e8c1a9f2b3e5"}}
+  - {"name":"🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 51","type":"vless","server":"111.235.151.188","port":49359,"uuid":"6ea2dca9-fbfd-44bc-b66a-1892163a8d39","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"snapp.ir","flow":"xtls-rprx-vision","reality-opts":{"public-key":"qge9A3sHcA5PPaHijmnXcnN4DYrtQQN6s2E7Xt4pL0U","short-id":"f77b18e2eb71f098"}}
 
 rule-providers:
   ir_domains:
@@ -49,22 +48,19 @@ proxy-groups:
     interval: 300
     tolerance: 50 
     proxies:
-      - '🇧🇪 BE | 🟢 | vless | @NamiraConfigs | 49'
-      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 50'
+      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 51'
 
   - name: 📉 Fallback
     type: fallback
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies:
-      - '🇧🇪 BE | 🟢 | vless | @NamiraConfigs | 49'
-      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 50'
+      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 51'
       
   - name: All-Proxies
     type: select
     proxies:
-      - '🇧🇪 BE | 🟢 | vless | @NamiraConfigs | 49'
-      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 50'
+      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 51'
 
 rules:
   - IP-CIDR,127.0.0.1/32,DIRECT,no-resolve

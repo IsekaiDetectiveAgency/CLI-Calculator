@@ -105,14 +105,14 @@
             "type": "selector",
             "outbounds": [
                 "URL-TEST",
-                "🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 50"
+                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 51"
             ]
         },
         {
             "tag": "URL-TEST",
             "type": "urltest",
             "outbounds": [
-                "🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 50"
+                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 51"
             ],
             "url": "https://www.gstatic.com/generate_204",
             "interval": "3m",
@@ -135,16 +135,16 @@
             "type": "dns"
         },
         {
-            "tag": "🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 50",
+            "tag": "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 51",
             "type": "vless",
-            "server": "199.195.198.44",
-            "server_port": 443,
-            "uuid": "89fe9fc2-c19b-5a13-ac5d-13edc7a408e8",
+            "server": "111.235.151.188",
+            "server_port": 49359,
+            "uuid": "6ea2dca9-fbfd-44bc-b66a-1892163a8d39",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "gateway.icloud.com",
+                "server_name": "snapp.ir",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
@@ -152,8 +152,8 @@
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "pU6GeeLYaSzkwHX9DYSsXoCOKqxwNW516OqWC51EAFE",
-                    "short_id": "7c5ccad252201846"
+                    "public_key": "qge9A3sHcA5PPaHijmnXcnN4DYrtQQN6s2E7Xt4pL0U",
+                    "short_id": "f77b18e2eb71f098"
                 }
             }
         }
