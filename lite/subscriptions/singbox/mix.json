@@ -105,14 +105,14 @@
             "type": "selector",
             "outbounds": [
                 "URL-TEST",
-                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 52"
+                "🇺🇦 UA | 🟢 | vless | @NamiraConfigs | 52"
             ]
         },
         {
             "tag": "URL-TEST",
             "type": "urltest",
             "outbounds": [
-                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 52"
+                "🇺🇦 UA | 🟢 | vless | @NamiraConfigs | 52"
             ],
             "url": "https://www.gstatic.com/generate_204",
             "interval": "3m",
@@ -135,25 +135,25 @@
             "type": "dns"
         },
         {
-            "tag": "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 52",
+            "tag": "🇺🇦 UA | 🟢 | vless | @NamiraConfigs | 52",
             "type": "vless",
-            "server": "tm.onyx-virtual.ir",
-            "server_port": 443,
-            "uuid": "67469d55-2d26-42a0-992b-1865932f91ec",
+            "server": "leviko-ua6265.shopingggg.ir",
+            "server_port": 52014,
+            "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "www.hetzner.com",
+                "server_name": "cloudflare.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "chrome"
+                    "fingerprint": "random"
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "NG00hb2Ld0QT8VuLMIG-JYpE0KFylM4wnBHtomh2vXk",
-                    "short_id": "fcc47a02030a5e99"
+                    "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+                    "short_id": "d4b7e8c1a9f2b3e5"
                 }
             }
         }

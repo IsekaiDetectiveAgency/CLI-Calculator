@@ -17,10 +17,10 @@ dns:
   nameserver: [8.8.4.4, 1.0.0.1, "https://1.0.0.1/dns-query"]
 
 proxies:
-  - {"name":"🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 48","type":"vless","server":"panel.jorvexo.ir","port":1152,"uuid":"5e3ec8c0-5d57-4df7-b1c7-28051c170556","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"in.tradingview.com","reality-opts":{"public-key":"Fmhl6wGywDftzMcxYFyzGrlHvP-XCwujzo_ULibHfHE","short-id":"ead6bdba606219a2"}}
-  - {"name":"🇧🇪 BE | 🟢 | vless | @NamiraConfigs | 49","type":"vless","server":"82.152.192.208","port":52014,"uuid":"652c1a22-1b2a-42f0-8b01-16de5ca99da3","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"cloudflare.com","flow":"xtls-rprx-vision","reality-opts":{"public-key":"JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s","short-id":"d4b7e8c1a9f2b3e5"}}
-  - {"name":"🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 50","type":"vless","server":"64.204.147.16","port":52014,"uuid":"652c1a22-1b2a-42f0-8b01-16de5ca99da3","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"cloudflare.com","flow":"xtls-rprx-vision","reality-opts":{"public-key":"JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s","short-id":"d4b7e8c1a9f2b3e5"}}
-  - {"name":"🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 52","type":"vless","server":"tm.onyx-virtual.ir","port":443,"uuid":"67469d55-2d26-42a0-992b-1865932f91ec","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"www.hetzner.com","flow":"xtls-rprx-vision","reality-opts":{"public-key":"NG00hb2Ld0QT8VuLMIG-JYpE0KFylM4wnBHtomh2vXk","short-id":"fcc47a02030a5e99"}}
+  - {"name":"🇷🇺 RU | 🟢 | vless | @NamiraConfigs | 48","type":"vless","server":"m2.djidji.trade","port":7443,"uuid":"2967adb0-48d0-4e9d-b249-f907acc8fdb0","tls":true,"network":"tcp","client-fingerprint":"firefox","udp":true,"servername":"b141.djidji.trade","reality-opts":{"public-key":"zeWWyOZVP7vDeVwuZgkO5jYHAILqSio7mkzn4YABjCs","short-id":"e31a74430003d4e5"}}
+  - {"name":"🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 49","type":"vless","server":"bank.mobile-signal.sbs","port":8088,"uuid":"8eb4324a-1469-41ba-8528-a710e6531a8b","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"www.google.com","reality-opts":{"public-key":"3VyZ7Ay2-vUqIS3wZG0lYt3RAIHyMdyTIyDDZgcutkg","short-id":"873e6ff12cdbcefd"}}
+  - {"name":"🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 50","type":"vless","server":"shopm.mobile-signal.sbs","port":2021,"uuid":"8eb4324a-1469-41ba-8528-a710e6531a8b","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"www.google.com","reality-opts":{"public-key":"SaAd3Oi1GIqXWBBP8BkLwfvLLjEMOzrXxKvfMDTv0So","short-id":"a6dcac6ca821f5e3"}}
+  - {"name":"🇫🇷 FR | 🟢 | trojan | @NamiraConfigs | 51","type":"trojan","server":"panel.jeprost.ir","port":2097,"password":"cfb74f9becd54d4782e21dfe7c02b320","skip-cert-verify":false}
 
 rule-providers:
   ir_domains:
@@ -51,28 +51,28 @@ proxy-groups:
     interval: 300
     tolerance: 50 
     proxies:
-      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 48'
-      - '🇧🇪 BE | 🟢 | vless | @NamiraConfigs | 49'
+      - '🇷🇺 RU | 🟢 | vless | @NamiraConfigs | 48'
+      - '🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 49'
       - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 50'
-      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 52'
+      - '🇫🇷 FR | 🟢 | trojan | @NamiraConfigs | 51'
 
   - name: 📉 Fallback
     type: fallback
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies:
-      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 48'
-      - '🇧🇪 BE | 🟢 | vless | @NamiraConfigs | 49'
+      - '🇷🇺 RU | 🟢 | vless | @NamiraConfigs | 48'
+      - '🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 49'
       - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 50'
-      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 52'
+      - '🇫🇷 FR | 🟢 | trojan | @NamiraConfigs | 51'
       
   - name: All-Proxies
     type: select
     proxies:
-      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 48'
-      - '🇧🇪 BE | 🟢 | vless | @NamiraConfigs | 49'
+      - '🇷🇺 RU | 🟢 | vless | @NamiraConfigs | 48'
+      - '🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 49'
       - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 50'
-      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 52'
+      - '🇫🇷 FR | 🟢 | trojan | @NamiraConfigs | 51'
 
 rules:
   - IP-CIDR,127.0.0.1/32,DIRECT,no-resolve
