@@ -17,7 +17,8 @@ dns:
   nameserver: [8.8.4.4, 1.0.0.1, "https://1.0.0.1/dns-query"]
 
 proxies:
-  - {"name":"🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 47","type":"vless","server":"gn.zweshop.ir","port":443,"uuid":"16c47fbd-bd28-49d8-9289-213050ed39f5","tls":true,"network":"tcp","client-fingerprint":"firefox","udp":true,"servername":"tgju.org","flow":"xtls-rprx-vision","reality-opts":{"public-key":"E5hpT3rlTIuWVGcgA6_UDrv3q6G4BGHtI8xe-oXPV0A","short-id":"e254ee3a57dfab7d"}}
+  - {"name":"🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 47","type":"vless","server":"afshin.daltoonserver.ir","port":330,"uuid":"0955a373-6858-40b9-bfe3-ad70580de553","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"updates.cdn-apple.com","reality-opts":{"public-key":"x8U_rnyU2FP0EmB7YJ7tbpJOT5JF1f0L6pPUbTnFljg","short-id":"45"}}
+  - {"name":"❔ XX | 🟢 | vless | @NamiraConfigs | 50","type":"vless","server":"panel.jeprost.ir","port":2083,"uuid":"6dd7b6ac-7c58-4435-8dd1-41d6e18680bb","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"www.samsung.com","reality-opts":{"public-key":"llKlcNb9vVsBclt6U2Q9hhTln9jYZGuqW9-fM3s7yX8","short-id":"c1"}}
 
 rule-providers:
   ir_domains:
@@ -49,6 +50,7 @@ proxy-groups:
     tolerance: 50 
     proxies:
       - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 47'
+      - '❔ XX | 🟢 | vless | @NamiraConfigs | 50'
 
   - name: 📉 Fallback
     type: fallback
@@ -56,11 +58,13 @@ proxy-groups:
     interval: 300
     proxies:
       - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 47'
+      - '❔ XX | 🟢 | vless | @NamiraConfigs | 50'
       
   - name: All-Proxies
     type: select
     proxies:
       - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 47'
+      - '❔ XX | 🟢 | vless | @NamiraConfigs | 50'
 
 rules:
   - IP-CIDR,127.0.0.1/32,DIRECT,no-resolve
