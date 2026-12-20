@@ -17,8 +17,9 @@ dns:
   nameserver: [8.8.4.4, 1.0.0.1, "https://1.0.0.1/dns-query"]
 
 proxies:
-  - {"name":"🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 46","type":"vless","server":"179.254.115.111","port":443,"uuid":"cda0862a-0f87-4be9-8ed8-1d0c9e382839","tls":true,"network":"grpc","client-fingerprint":"firefox","udp":true,"servername":"0592efg.us8.h1clayd.click","grpc-opts":{"grpc-service-name":"99f2107b03f8"},"reality-opts":{"public-key":"cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk","short-id":"bd8f712209a9c283"}}
-  - {"name":"🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 47","type":"vless","server":"79.182.39.135","port":443,"uuid":"cda0862a-0f87-4be9-8ed8-1d0c9e382839","tls":true,"network":"grpc","client-fingerprint":null,"udp":true,"servername":"15b171g.nl7.h1clayd.click","grpc-opts":{"grpc-service-name":"5b79e8a94241"},"reality-opts":{"public-key":"zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE","short-id":"50a749f0eccb628c"}}
+  - {"name":"🇮🇹 IT | 🟢 | vless | @NamiraConfigs | 47","type":"vless","server":"81.22.36.7","port":52014,"uuid":"652c1a22-1b2a-42f0-8b01-16de5ca99da3","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"cloudflare.com","flow":"xtls-rprx-vision","reality-opts":{"public-key":"JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s","short-id":"d4b7e8c1a9f2b3e5"}}
+  - {"name":"🇺🇦 UA | 🟢 | vless | @NamiraConfigs | 50","type":"vless","server":"185.164.175.52","port":52014,"uuid":"652c1a22-1b2a-42f0-8b01-16de5ca99da3","tls":true,"network":"tcp","client-fingerprint":"firefox","udp":true,"servername":"cloudflare.com","flow":"xtls-rprx-vision","reality-opts":{"public-key":"JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s","short-id":"d4b7e8c1a9f2b3e5"}}
+  - {"name":"🇺🇦 UA | 🟢 | vless | @NamiraConfigs | 51","type":"vless","server":"185.164.175.115","port":52014,"uuid":"652c1a22-1b2a-42f0-8b01-16de5ca99da3","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"cloudflare.com","flow":"xtls-rprx-vision","reality-opts":{"public-key":"JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s","short-id":"d4b7e8c1a9f2b3e5"}}
 
 rule-providers:
   ir_domains:
@@ -49,22 +50,25 @@ proxy-groups:
     interval: 300
     tolerance: 50 
     proxies:
-      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 46'
-      - '🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 47'
+      - '🇮🇹 IT | 🟢 | vless | @NamiraConfigs | 47'
+      - '🇺🇦 UA | 🟢 | vless | @NamiraConfigs | 50'
+      - '🇺🇦 UA | 🟢 | vless | @NamiraConfigs | 51'
 
   - name: 📉 Fallback
     type: fallback
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies:
-      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 46'
-      - '🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 47'
+      - '🇮🇹 IT | 🟢 | vless | @NamiraConfigs | 47'
+      - '🇺🇦 UA | 🟢 | vless | @NamiraConfigs | 50'
+      - '🇺🇦 UA | 🟢 | vless | @NamiraConfigs | 51'
       
   - name: All-Proxies
     type: select
     proxies:
-      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 46'
-      - '🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 47'
+      - '🇮🇹 IT | 🟢 | vless | @NamiraConfigs | 47'
+      - '🇺🇦 UA | 🟢 | vless | @NamiraConfigs | 50'
+      - '🇺🇦 UA | 🟢 | vless | @NamiraConfigs | 51'
 
 rules:
   - IP-CIDR,127.0.0.1/32,DIRECT,no-resolve
