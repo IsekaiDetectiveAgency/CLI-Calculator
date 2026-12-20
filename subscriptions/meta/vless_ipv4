@@ -17,8 +17,8 @@ dns:
   nameserver: [8.8.4.4, 1.0.0.1, "https://1.0.0.1/dns-query"]
 
 proxies:
-  - {"name":"🇺🇸 US | 🟢 | vless | @NamiraConfigs | 49","type":"vless","server":"104.18.35.86","port":2083,"uuid":"a1de0630-5786-48a0-84f6-dc6f2de10d6d","tls":true,"network":"ws","client-fingerprint":"chrome","udp":true,"servername":"vlsovip.1d.mom","ws-opts":{"path":"/fp=unsafefp=chromefp=chrome","headers":{"Host":"vlsovip.1d.mom"}}}
-  - {"name":"🇺🇸 US | 🟢 | vless | @NamiraConfigs | 52","type":"vless","server":"104.17.167.185","port":2083,"uuid":"7b102311-43fd-4e8f-877e-8090623c101d","tls":true,"network":"ws","client-fingerprint":"chrome","udp":true,"servername":"vp21.cc.cd","ws-opts":{"path":"/","headers":{"Host":"vp21.cc.cd"}}}
+  - {"name":"🇺🇸 US | 🟢 | vless | @NamiraConfigs | 47","type":"vless","server":"104.18.35.86","port":2083,"uuid":"a1de0630-5786-48a0-84f6-dc6f2de10d6d","tls":true,"network":"ws","client-fingerprint":"chrome","udp":true,"servername":"vlsovip.1d.mom","ws-opts":{"path":"/fp=unsafefp=chromefp=chrome","headers":{"Host":"vlsovip.1d.mom"}}}
+  - {"name":"🇺🇸 US | 🟢 | vless | @NamiraConfigs | 50","type":"vless","server":"104.17.167.185","port":2083,"uuid":"7b102311-43fd-4e8f-877e-8090623c101d","tls":true,"network":"ws","client-fingerprint":"chrome","udp":true,"servername":"vp21.cc.cd","ws-opts":{"path":"/","headers":{"Host":"vp21.cc.cd"}}}
 
 rule-providers:
   ir_domains:
@@ -49,22 +49,22 @@ proxy-groups:
     interval: 300
     tolerance: 50 
     proxies:
-      - '🇺🇸 US | 🟢 | vless | @NamiraConfigs | 49'
-      - '🇺🇸 US | 🟢 | vless | @NamiraConfigs | 52'
+      - '🇺🇸 US | 🟢 | vless | @NamiraConfigs | 47'
+      - '🇺🇸 US | 🟢 | vless | @NamiraConfigs | 50'
 
   - name: 📉 Fallback
     type: fallback
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies:
-      - '🇺🇸 US | 🟢 | vless | @NamiraConfigs | 49'
-      - '🇺🇸 US | 🟢 | vless | @NamiraConfigs | 52'
+      - '🇺🇸 US | 🟢 | vless | @NamiraConfigs | 47'
+      - '🇺🇸 US | 🟢 | vless | @NamiraConfigs | 50'
       
   - name: All-Proxies
     type: select
     proxies:
-      - '🇺🇸 US | 🟢 | vless | @NamiraConfigs | 49'
-      - '🇺🇸 US | 🟢 | vless | @NamiraConfigs | 52'
+      - '🇺🇸 US | 🟢 | vless | @NamiraConfigs | 47'
+      - '🇺🇸 US | 🟢 | vless | @NamiraConfigs | 50'
 
 rules:
   - IP-CIDR,127.0.0.1/32,DIRECT,no-resolve

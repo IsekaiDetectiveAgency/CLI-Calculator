@@ -17,7 +17,7 @@ dns:
   nameserver: [8.8.4.4, 1.0.0.1, "https://1.0.0.1/dns-query"]
 
 proxies:
-  - {"name":"🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 51","type":"vless","server":"foriran.captain-na.com","port":49448,"uuid":"0aee6f21-b9cc-47e4-a447-c83d0976d57c","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"www.cloudflare.com","reality-opts":{"public-key":"NfFW9fJiDRgE8y9wzlkW1YiSu8zc-cG6h04o6UBdUkY","short-id":"896ca4"}}
+  - {"name":"🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 49","type":"vless","server":"foriran.captain-na.com","port":49448,"uuid":"0aee6f21-b9cc-47e4-a447-c83d0976d57c","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"www.cloudflare.com","reality-opts":{"public-key":"NfFW9fJiDRgE8y9wzlkW1YiSu8zc-cG6h04o6UBdUkY","short-id":"896ca4"}}
 
 rule-providers:
   ir_domains:
@@ -48,19 +48,19 @@ proxy-groups:
     interval: 300
     tolerance: 50 
     proxies:
-      - '🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 51'
+      - '🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 49'
 
   - name: 📉 Fallback
     type: fallback
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies:
-      - '🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 51'
+      - '🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 49'
       
   - name: All-Proxies
     type: select
     proxies:
-      - '🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 51'
+      - '🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 49'
 
 rules:
   - IP-CIDR,127.0.0.1/32,DIRECT,no-resolve
