@@ -105,14 +105,14 @@
             "type": "selector",
             "outbounds": [
                 "URL-TEST",
-                "🇹🇷 TR | 🟢 | vless | @NamiraConfigs | 49"
+                "🇸🇮 SI | 🟢 | vless | @NamiraConfigs | 51"
             ]
         },
         {
             "tag": "URL-TEST",
             "type": "urltest",
             "outbounds": [
-                "🇹🇷 TR | 🟢 | vless | @NamiraConfigs | 49"
+                "🇸🇮 SI | 🟢 | vless | @NamiraConfigs | 51"
             ],
             "url": "https://www.gstatic.com/generate_204",
             "interval": "3m",
@@ -135,25 +135,25 @@
             "type": "dns"
         },
         {
-            "tag": "🇹🇷 TR | 🟢 | vless | @NamiraConfigs | 49",
+            "tag": "🇸🇮 SI | 🟢 | vless | @NamiraConfigs | 51",
             "type": "vless",
-            "server": "tr2.devmixa.ir",
-            "server_port": 8443,
-            "uuid": "b9ec45d9-0e0e-41e7-9807-937eebe982fd",
+            "server": "0000000-27788888888-266-----------1---------1.kafsh-topakin.ir",
+            "server_port": 2082,
+            "uuid": "-----------BanV2ray----------",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "aparat.com",
+                "server_name": "xmfhlpy.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "chrome"
+                    "fingerprint": "safari"
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "MYeG5kHdzNLE4aQzoO84NL_x0W2NC-voYGUTi1sO93s",
-                    "short_id": "866620a6c222c04c"
+                    "public_key": "rE8SP-UksM1WIu_fegRQLzrtK1iZ75uu6Z7SRH6_G0o",
+                    "short_id": ""
                 }
             }
         }
