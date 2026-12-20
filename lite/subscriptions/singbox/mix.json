@@ -137,14 +137,14 @@
         {
             "tag": "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 50",
             "type": "vless",
-            "server": "104.17.167.185",
-            "server_port": 2083,
-            "uuid": "7b102311-43fd-4e8f-877e-8090623c101d",
+            "server": "inch.crossnet.ir",
+            "server_port": 443,
+            "uuid": "10ec043c-a09d-4bf4-74b5-2ceb655548d3",
             "flow": "",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "vp21.cc.cd",
+                "server_name": "djweh9i8ltdsj.cloudfront.net",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
@@ -153,9 +153,9 @@
             },
             "transport": {
                 "type": "ws",
-                "path": "/",
+                "path": "/login",
                 "headers": {
-                    "Host": "vp21.cc.cd"
+                    "Host": "djweh9i8ltdsj.cloudfront.net"
                 }
             }
         }

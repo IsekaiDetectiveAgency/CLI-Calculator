@@ -17,9 +17,7 @@ dns:
   nameserver: [8.8.4.4, 1.0.0.1, "https://1.0.0.1/dns-query"]
 
 proxies:
-  - {"name":"🇺🇸 US | 🟢 | vless | @NamiraConfigs | 46","type":"vless","server":"saas.sin.fan","port":443,"uuid":"5d7b401c-78fa-4254-872e-6d42bf7e75ec","tls":true,"network":"ws","client-fingerprint":"chrome","udp":true,"servername":"vp19.1145678.xyz","ws-opts":{"path":"/","headers":{"Host":"vp19.1145678.xyz"}}}
-  - {"name":"🇺🇸 US | 🟢 | vless | @NamiraConfigs | 48","type":"vless","server":"saas.sin.fan","port":2096,"uuid":"5d7b401c-78fa-4254-872e-6d42bf7e75ec","tls":true,"network":"ws","client-fingerprint":"chrome","udp":true,"servername":"vp13.1145678.xyz","ws-opts":{"path":"/index/contentfp=chrome","headers":{"Host":"vp13.1145678.xyz"}}}
-  - {"name":"🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 49","type":"vless","server":"foriran.captain-na.com","port":49448,"uuid":"0aee6f21-b9cc-47e4-a447-c83d0976d57c","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"www.cloudflare.com","reality-opts":{"public-key":"NfFW9fJiDRgE8y9wzlkW1YiSu8zc-cG6h04o6UBdUkY","short-id":"896ca4"}}
+
 
 rule-providers:
   ir_domains:
@@ -50,25 +48,19 @@ proxy-groups:
     interval: 300
     tolerance: 50 
     proxies:
-      - '🇺🇸 US | 🟢 | vless | @NamiraConfigs | 46'
-      - '🇺🇸 US | 🟢 | vless | @NamiraConfigs | 48'
-      - '🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 49'
+
 
   - name: 📉 Fallback
     type: fallback
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies:
-      - '🇺🇸 US | 🟢 | vless | @NamiraConfigs | 46'
-      - '🇺🇸 US | 🟢 | vless | @NamiraConfigs | 48'
-      - '🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 49'
+
       
   - name: All-Proxies
     type: select
     proxies:
-      - '🇺🇸 US | 🟢 | vless | @NamiraConfigs | 46'
-      - '🇺🇸 US | 🟢 | vless | @NamiraConfigs | 48'
-      - '🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 49'
+
 
 rules:
   - IP-CIDR,127.0.0.1/32,DIRECT,no-resolve
