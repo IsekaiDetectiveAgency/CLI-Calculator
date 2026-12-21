@@ -105,14 +105,14 @@
             "type": "selector",
             "outbounds": [
                 "URL-TEST",
-                "🇵🇱 PL | 🟢 | vless | @NamiraConfigs | 50"
+                "🇺🇦 UA | 🟢 | vless | @NamiraConfigs | 52"
             ]
         },
         {
             "tag": "URL-TEST",
             "type": "urltest",
             "outbounds": [
-                "🇵🇱 PL | 🟢 | vless | @NamiraConfigs | 50"
+                "🇺🇦 UA | 🟢 | vless | @NamiraConfigs | 52"
             ],
             "url": "https://www.gstatic.com/generate_204",
             "interval": "3m",
@@ -135,9 +135,9 @@
             "type": "dns"
         },
         {
-            "tag": "🇵🇱 PL | 🟢 | vless | @NamiraConfigs | 50",
+            "tag": "🇺🇦 UA | 🟢 | vless | @NamiraConfigs | 52",
             "type": "vless",
-            "server": "178.95.224.7",
+            "server": "185.164.175.106",
             "server_port": 52014,
             "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
             "flow": "xtls-rprx-vision",
