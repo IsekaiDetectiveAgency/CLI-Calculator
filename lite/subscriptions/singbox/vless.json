@@ -105,14 +105,14 @@
             "type": "selector",
             "outbounds": [
                 "URL-TEST",
-                "❔ XX | 🟢 | vless | @NamiraConfigs | 50"
+                "🇫🇮 FI | 🔴 | vless | @NamiraConfigs | 50"
             ]
         },
         {
             "tag": "URL-TEST",
             "type": "urltest",
             "outbounds": [
-                "❔ XX | 🟢 | vless | @NamiraConfigs | 50"
+                "🇫🇮 FI | 🔴 | vless | @NamiraConfigs | 50"
             ],
             "url": "https://www.gstatic.com/generate_204",
             "interval": "3m",
@@ -135,27 +135,13 @@
             "type": "dns"
         },
         {
-            "tag": "❔ XX | 🟢 | vless | @NamiraConfigs | 50",
+            "tag": "🇫🇮 FI | 🔴 | vless | @NamiraConfigs | 50",
             "type": "vless",
-            "server": "panel.jeprost.ir",
-            "server_port": 2083,
-            "uuid": "6dd7b6ac-7c58-4435-8dd1-41d6e18680bb",
-            "flow": "xtls-rprx-vision",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "www.samsung.com",
-                "insecure": true,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "llKlcNb9vVsBclt6U2Q9hhTln9jYZGuqW9-fM3s7yX8",
-                    "short_id": "c1"
-                }
-            }
+            "server": "bgs1.PRinT88.iR",
+            "server_port": 80,
+            "uuid": "9894d082-08ec-4689-a0ad-4922dfc82d49",
+            "flow": "",
+            "packet_encoding": "xudp"
         }
     ],
     "route": {

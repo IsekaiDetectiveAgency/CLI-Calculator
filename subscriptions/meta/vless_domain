@@ -17,9 +17,11 @@ dns:
   nameserver: [8.8.4.4, 1.0.0.1, "https://1.0.0.1/dns-query"]
 
 proxies:
-  - {"name":"🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 47","type":"vless","server":"afshin.daltoonserver.ir","port":330,"uuid":"0955a373-6858-40b9-bfe3-ad70580de553","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"updates.cdn-apple.com","reality-opts":{"public-key":"x8U_rnyU2FP0EmB7YJ7tbpJOT5JF1f0L6pPUbTnFljg","short-id":"45"}}
-  - {"name":"🇫🇮 FI | 🔴 | vless | @NamiraConfigs | 49","type":"vless","server":"mds11.PRinT88.iR","port":80,"uuid":"9894d082-08ec-4689-a0ad-4922dfc82d49","tls":false,"network":"tcp","client-fingerprint":"chrome","udp":true}
-  - {"name":"❔ XX | 🟢 | vless | @NamiraConfigs | 50","type":"vless","server":"panel.jeprost.ir","port":2083,"uuid":"6dd7b6ac-7c58-4435-8dd1-41d6e18680bb","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"www.samsung.com","reality-opts":{"public-key":"llKlcNb9vVsBclt6U2Q9hhTln9jYZGuqW9-fM3s7yX8","short-id":"c1"}}
+  - {"name":"🇮🇷 IR | 🟢 | vless | @NamiraConfigs | 46","type":"vless","server":"frank20.zarghamweb.ir","port":53999,"uuid":"c1cdbb54-4633-415b-80f3-88f9bae2316a","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"pasar.zarghamweb.ir","flow":"xtls-rprx-vision"}
+  - {"name":"🇸🇪 SE | 🟢 | vless | @NamiraConfigs | 47","type":"vless","server":"flint27.manidex.com","port":443,"uuid":"5eb8511d-5dd2-4a1d-9657-8ee150da6607","tls":true,"network":"grpc","client-fingerprint":"chrome","udp":true,"servername":"google.com","grpc-opts":{"grpc-service-name":"PR51bicuKiLZxHjmpooQUGfP"},"reality-opts":{"public-key":"WreHp6wmUl1mihKBQlf0hT0cSe9byZYj7FfoEqPrXiA","short-id":"b38a28"}}
+  - {"name":"🇹🇷 TR | 🔴 | vless | @NamiraConfigs | 48","type":"vless","server":"Pasarguard.panelstan.ir","port":8080,"uuid":"9fffa9df-ac75-4a15-be1e-fbd07b2d8506","tls":false,"network":"tcp","client-fingerprint":"chrome","udp":true}
+  - {"name":"🇮🇷 IR | 🟢 | vless | @NamiraConfigs | 49","type":"vless","server":"nl1.nllnroute.xyz","port":444,"uuid":"fa22ee22-8b3a-46c5-82fe-19663b011fab","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"www.samsung.com","flow":"xtls-rprx-vision","reality-opts":{"public-key":"5tVqCHMLvCTGZ_rw01CjvnSFkiKpzX4yWDJB20F99xc","short-id":"e53438b61c922d66"}}
+  - {"name":"🇫🇮 FI | 🔴 | vless | @NamiraConfigs | 50","type":"vless","server":"bgs1.PRinT88.iR","port":80,"uuid":"9894d082-08ec-4689-a0ad-4922dfc82d49","tls":false,"network":"tcp","client-fingerprint":"chrome","udp":true}
 
 rule-providers:
   ir_domains:
@@ -50,25 +52,31 @@ proxy-groups:
     interval: 300
     tolerance: 50 
     proxies:
-      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 47'
-      - '🇫🇮 FI | 🔴 | vless | @NamiraConfigs | 49'
-      - '❔ XX | 🟢 | vless | @NamiraConfigs | 50'
+      - '🇮🇷 IR | 🟢 | vless | @NamiraConfigs | 46'
+      - '🇸🇪 SE | 🟢 | vless | @NamiraConfigs | 47'
+      - '🇹🇷 TR | 🔴 | vless | @NamiraConfigs | 48'
+      - '🇮🇷 IR | 🟢 | vless | @NamiraConfigs | 49'
+      - '🇫🇮 FI | 🔴 | vless | @NamiraConfigs | 50'
 
   - name: 📉 Fallback
     type: fallback
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies:
-      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 47'
-      - '🇫🇮 FI | 🔴 | vless | @NamiraConfigs | 49'
-      - '❔ XX | 🟢 | vless | @NamiraConfigs | 50'
+      - '🇮🇷 IR | 🟢 | vless | @NamiraConfigs | 46'
+      - '🇸🇪 SE | 🟢 | vless | @NamiraConfigs | 47'
+      - '🇹🇷 TR | 🔴 | vless | @NamiraConfigs | 48'
+      - '🇮🇷 IR | 🟢 | vless | @NamiraConfigs | 49'
+      - '🇫🇮 FI | 🔴 | vless | @NamiraConfigs | 50'
       
   - name: All-Proxies
     type: select
     proxies:
-      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 47'
-      - '🇫🇮 FI | 🔴 | vless | @NamiraConfigs | 49'
-      - '❔ XX | 🟢 | vless | @NamiraConfigs | 50'
+      - '🇮🇷 IR | 🟢 | vless | @NamiraConfigs | 46'
+      - '🇸🇪 SE | 🟢 | vless | @NamiraConfigs | 47'
+      - '🇹🇷 TR | 🔴 | vless | @NamiraConfigs | 48'
+      - '🇮🇷 IR | 🟢 | vless | @NamiraConfigs | 49'
+      - '🇫🇮 FI | 🔴 | vless | @NamiraConfigs | 50'
 
 rules:
   - IP-CIDR,127.0.0.1/32,DIRECT,no-resolve
