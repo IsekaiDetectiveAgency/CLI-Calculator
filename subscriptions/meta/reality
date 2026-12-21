@@ -17,8 +17,10 @@ dns:
   nameserver: [8.8.4.4, 1.0.0.1, "https://1.0.0.1/dns-query"]
 
 proxies:
-  - {"name":"🇸🇪 SE | 🟢 | vless | @NamiraConfigs | 47","type":"vless","server":"flint27.manidex.com","port":443,"uuid":"5eb8511d-5dd2-4a1d-9657-8ee150da6607","tls":true,"network":"grpc","client-fingerprint":"chrome","udp":true,"servername":"google.com","grpc-opts":{"grpc-service-name":"PR51bicuKiLZxHjmpooQUGfP"},"reality-opts":{"public-key":"WreHp6wmUl1mihKBQlf0hT0cSe9byZYj7FfoEqPrXiA","short-id":"b38a28"}}
-  - {"name":"🇮🇷 IR | 🟢 | vless | @NamiraConfigs | 49","type":"vless","server":"nl1.nllnroute.xyz","port":444,"uuid":"fa22ee22-8b3a-46c5-82fe-19663b011fab","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"www.samsung.com","flow":"xtls-rprx-vision","reality-opts":{"public-key":"5tVqCHMLvCTGZ_rw01CjvnSFkiKpzX4yWDJB20F99xc","short-id":"e53438b61c922d66"}}
+  - {"name":"🇮🇪 IE | 🟢 | vless | @NamiraConfigs | 47","type":"vless","server":"151.245.149.7","port":52014,"uuid":"652c1a22-1b2a-42f0-8b01-16de5ca99da3","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"cloudflare.com","flow":"xtls-rprx-vision","reality-opts":{"public-key":"JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s","short-id":"d4b7e8c1a9f2b3e5"}}
+  - {"name":"🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 48","type":"vless","server":"153.56.229.45","port":443,"uuid":"e3a5bf36-5607-4fc7-bd56-a11d335e204b","tls":true,"network":"grpc","client-fingerprint":null,"udp":true,"servername":"fcbda2g.ch1.h1clayd.click","grpc-opts":{"grpc-service-name":"e5095a920705"},"reality-opts":{"public-key":"4-wFukWF_9gseyS__CzzRXpnMDXFQUVUGoMVzipFQjk","short-id":"382b3627f689eb99"}}
+  - {"name":"🇺🇸 US | 🟢 | vless | @NamiraConfigs | 49","type":"vless","server":"38.125.120.177","port":443,"uuid":"58c71bfc-ec29-4b4a-b255-b32d9bc4b125","tls":true,"network":"tcp","client-fingerprint":"safari","udp":true,"servername":"www.apple.com","flow":"xtls-rprx-vision","reality-opts":{"public-key":"LgR1YOZUolFwgJp_c3lUldgcriz9W0-7bwiC0o_owl8","short-id":"472c65f5eb2cec18"}}
+  - {"name":"🇵🇱 PL | 🟢 | vless | @NamiraConfigs | 50","type":"vless","server":"178.95.224.7","port":52014,"uuid":"652c1a22-1b2a-42f0-8b01-16de5ca99da3","tls":true,"network":"tcp","client-fingerprint":null,"udp":true,"servername":"cloudflare.com","flow":"xtls-rprx-vision","reality-opts":{"public-key":"JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s","short-id":"d4b7e8c1a9f2b3e5"}}
 
 rule-providers:
   ir_domains:
@@ -49,22 +51,28 @@ proxy-groups:
     interval: 300
     tolerance: 50 
     proxies:
-      - '🇸🇪 SE | 🟢 | vless | @NamiraConfigs | 47'
-      - '🇮🇷 IR | 🟢 | vless | @NamiraConfigs | 49'
+      - '🇮🇪 IE | 🟢 | vless | @NamiraConfigs | 47'
+      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 48'
+      - '🇺🇸 US | 🟢 | vless | @NamiraConfigs | 49'
+      - '🇵🇱 PL | 🟢 | vless | @NamiraConfigs | 50'
 
   - name: 📉 Fallback
     type: fallback
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies:
-      - '🇸🇪 SE | 🟢 | vless | @NamiraConfigs | 47'
-      - '🇮🇷 IR | 🟢 | vless | @NamiraConfigs | 49'
+      - '🇮🇪 IE | 🟢 | vless | @NamiraConfigs | 47'
+      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 48'
+      - '🇺🇸 US | 🟢 | vless | @NamiraConfigs | 49'
+      - '🇵🇱 PL | 🟢 | vless | @NamiraConfigs | 50'
       
   - name: All-Proxies
     type: select
     proxies:
-      - '🇸🇪 SE | 🟢 | vless | @NamiraConfigs | 47'
-      - '🇮🇷 IR | 🟢 | vless | @NamiraConfigs | 49'
+      - '🇮🇪 IE | 🟢 | vless | @NamiraConfigs | 47'
+      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 48'
+      - '🇺🇸 US | 🟢 | vless | @NamiraConfigs | 49'
+      - '🇵🇱 PL | 🟢 | vless | @NamiraConfigs | 50'
 
 rules:
   - IP-CIDR,127.0.0.1/32,DIRECT,no-resolve

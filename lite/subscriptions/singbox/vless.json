@@ -105,14 +105,14 @@
             "type": "selector",
             "outbounds": [
                 "URL-TEST",
-                "🇫🇮 FI | 🔴 | vless | @NamiraConfigs | 50"
+                "🇵🇱 PL | 🟢 | vless | @NamiraConfigs | 50"
             ]
         },
         {
             "tag": "URL-TEST",
             "type": "urltest",
             "outbounds": [
-                "🇫🇮 FI | 🔴 | vless | @NamiraConfigs | 50"
+                "🇵🇱 PL | 🟢 | vless | @NamiraConfigs | 50"
             ],
             "url": "https://www.gstatic.com/generate_204",
             "interval": "3m",
@@ -135,13 +135,27 @@
             "type": "dns"
         },
         {
-            "tag": "🇫🇮 FI | 🔴 | vless | @NamiraConfigs | 50",
+            "tag": "🇵🇱 PL | 🟢 | vless | @NamiraConfigs | 50",
             "type": "vless",
-            "server": "bgs1.PRinT88.iR",
-            "server_port": 80,
-            "uuid": "9894d082-08ec-4689-a0ad-4922dfc82d49",
-            "flow": "",
-            "packet_encoding": "xudp"
+            "server": "178.95.224.7",
+            "server_port": 52014,
+            "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "cloudflare.com",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": null
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+                    "short_id": "d4b7e8c1a9f2b3e5"
+                }
+            }
         }
     ],
     "route": {
