@@ -105,14 +105,14 @@
             "type": "selector",
             "outbounds": [
                 "URL-TEST",
-                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 51"
+                "🇵🇱 PL | 🟢 | vless | @NamiraConfigs | 50"
             ]
         },
         {
             "tag": "URL-TEST",
             "type": "urltest",
             "outbounds": [
-                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 51"
+                "🇵🇱 PL | 🟢 | vless | @NamiraConfigs | 50"
             ],
             "url": "https://www.gstatic.com/generate_204",
             "interval": "3m",
@@ -135,25 +135,25 @@
             "type": "dns"
         },
         {
-            "tag": "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 51",
+            "tag": "🇵🇱 PL | 🟢 | vless | @NamiraConfigs | 50",
             "type": "vless",
-            "server": "edge.arashdarbedar.ir",
+            "server": "2.26.188.103",
             "server_port": 443,
-            "uuid": "f31be4f5-9ecd-4dc2-878a-6bbb37b755f4",
+            "uuid": "676629d1-9460-438c-84e7-485d40e42d6f",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "www.cloudflare.com",
+                "server_name": "2.26.188.103",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "chrome"
+                    "fingerprint": "firefox"
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "OnofU9Za_jTie9KUW1KwOL_foZm2V_-0Y2cbv0JIzSI",
-                    "short_id": "d307b2"
+                    "public_key": "OlfVge496oNJdgvlx_8kxCKKRx-qkw5zb_9hkGF9DRw",
+                    "short_id": "df85dbaa77bc23f4"
                 }
             }
         }

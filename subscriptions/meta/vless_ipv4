@@ -17,7 +17,8 @@ dns:
   nameserver: [8.8.4.4, 1.0.0.1, "https://1.0.0.1/dns-query"]
 
 proxies:
-  - {"name":"🇺🇸 US | 🟢 | vless | @NamiraConfigs | 49","type":"vless","server":"104.21.19.28","port":443,"uuid":"3e2bbfcd-a54e-469b-8f48-94b56e5a70a6","tls":true,"network":"ws","client-fingerprint":"chrome","udp":true,"servername":"msg-queue-149b8c-gw.monitor-hub-d73f45.workers.dev","ws-opts":{"path":"/01b6fe8d1179dfdf?ed=2560","headers":{"Host":"msg-queue-149b8c-gw.monitor-hub-d73f45.workers.dev"}}}
+  - {"name":"🇬🇧 GB | 🟢 | vless | @NamiraConfigs | 49","type":"vless","server":"57.128.159.177","port":443,"uuid":"0574bf4a-8d71-4eb0-898c-e0505d2bcd06","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"www.cloudflare.com","flow":"xtls-rprx-vision","reality-opts":{"public-key":"ZxEUAHeyhwAY6Pd_mYrDmXvLLpIWYrDreKMRoEa6A3k","short-id":"91caff7495c0"}}
+  - {"name":"🇵🇱 PL | 🟢 | vless | @NamiraConfigs | 50","type":"vless","server":"2.26.188.103","port":443,"uuid":"676629d1-9460-438c-84e7-485d40e42d6f","tls":true,"network":"tcp","client-fingerprint":"firefox","udp":true,"servername":"2.26.188.103","flow":"xtls-rprx-vision","reality-opts":{"public-key":"OlfVge496oNJdgvlx_8kxCKKRx-qkw5zb_9hkGF9DRw","short-id":"df85dbaa77bc23f4"}}
 
 rule-providers:
   ir_domains:
@@ -48,19 +49,22 @@ proxy-groups:
     interval: 300
     tolerance: 50 
     proxies:
-      - '🇺🇸 US | 🟢 | vless | @NamiraConfigs | 49'
+      - '🇬🇧 GB | 🟢 | vless | @NamiraConfigs | 49'
+      - '🇵🇱 PL | 🟢 | vless | @NamiraConfigs | 50'
 
   - name: 📉 Fallback
     type: fallback
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies:
-      - '🇺🇸 US | 🟢 | vless | @NamiraConfigs | 49'
+      - '🇬🇧 GB | 🟢 | vless | @NamiraConfigs | 49'
+      - '🇵🇱 PL | 🟢 | vless | @NamiraConfigs | 50'
       
   - name: All-Proxies
     type: select
     proxies:
-      - '🇺🇸 US | 🟢 | vless | @NamiraConfigs | 49'
+      - '🇬🇧 GB | 🟢 | vless | @NamiraConfigs | 49'
+      - '🇵🇱 PL | 🟢 | vless | @NamiraConfigs | 50'
 
 rules:
   - IP-CIDR,127.0.0.1/32,DIRECT,no-resolve
