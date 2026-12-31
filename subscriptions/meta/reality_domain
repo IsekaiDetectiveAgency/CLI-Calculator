@@ -17,8 +17,7 @@ dns:
   nameserver: [8.8.4.4, 1.0.0.1, "https://1.0.0.1/dns-query"]
 
 proxies:
-  - {"name":"🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 48","type":"vless","server":"nl.tarfiq.ir","port":54740,"uuid":"7c343b03-40d4-43e9-94d1-835a478e52db","tls":true,"network":"tcp","client-fingerprint":"firefox","udp":true,"servername":"ai.android","flow":"xtls-rprx-vision","reality-opts":{"public-key":"1gdzY9kyUL5rIvRwjGQs0Xy1zmHEbo1tnBxkpVXCNAU","short-id":"c91b8a6943144abb"}}
-  - {"name":"🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 49","type":"vless","server":"pnldir.connectads.ir","port":2089,"uuid":"37d5517c-c793-4d5b-a0d4-52b7f0fc3d56","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"www.apple.com","reality-opts":{"public-key":"W0A9iauLYjm7HQDPBG0HyAkWIZ45vZiSMKbkOhwr5xQ","short-id":"f6a7b8c9"}}
+
 
 rule-providers:
   ir_domains:
@@ -49,22 +48,19 @@ proxy-groups:
     interval: 300
     tolerance: 50 
     proxies:
-      - '🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 48'
-      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 49'
+
 
   - name: 📉 Fallback
     type: fallback
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies:
-      - '🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 48'
-      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 49'
+
       
   - name: All-Proxies
     type: select
     proxies:
-      - '🇳🇱 NL | 🟢 | vless | @NamiraConfigs | 48'
-      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 49'
+
 
 rules:
   - IP-CIDR,127.0.0.1/32,DIRECT,no-resolve
