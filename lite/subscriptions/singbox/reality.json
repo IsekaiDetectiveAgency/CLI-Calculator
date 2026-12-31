@@ -105,14 +105,14 @@
             "type": "selector",
             "outbounds": [
                 "URL-TEST",
-                "🇧🇷 BR | 🟢 | vless | @NamiraConfigs | 50"
+                "🇬🇧 GB | 🟢 | vless | @NamiraConfigs | 50"
             ]
         },
         {
             "tag": "URL-TEST",
             "type": "urltest",
             "outbounds": [
-                "🇧🇷 BR | 🟢 | vless | @NamiraConfigs | 50"
+                "🇬🇧 GB | 🟢 | vless | @NamiraConfigs | 50"
             ],
             "url": "https://www.gstatic.com/generate_204",
             "interval": "3m",
@@ -135,16 +135,16 @@
             "type": "dns"
         },
         {
-            "tag": "🇧🇷 BR | 🟢 | vless | @NamiraConfigs | 50",
+            "tag": "🇬🇧 GB | 🟢 | vless | @NamiraConfigs | 50",
             "type": "vless",
-            "server": "leviko-nl3087.shopingggg.ir",
-            "server_port": 8443,
-            "uuid": "5cddd303-5908-4838-b90f-edc5044ff969",
+            "server": "172.99.190.56",
+            "server_port": 52014,
+            "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "nl20.zelviroi.org",
+                "server_name": "cloudflare.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
@@ -152,8 +152,8 @@
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "ilbq6Njk7yI7eFVcESkLcZoO3XGoalnQpDXY1AjYekE",
-                    "short_id": "d81829213f791f06"
+                    "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+                    "short_id": "d4b7e8c1a9f2b3e5"
                 }
             }
         }
