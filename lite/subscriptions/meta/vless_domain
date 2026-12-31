@@ -17,7 +17,7 @@ dns:
   nameserver: [8.8.4.4, 1.0.0.1, "https://1.0.0.1/dns-query"]
 
 proxies:
-  - {"name":"🇩🇪 DE | 🔴 | vless | @NamiraConfigs | 52","type":"vless","server":"powerbank.doccity.ir","port":443,"uuid":"af88bedf-98c9-4b67-a250-4b75160088b7","tls":false,"network":"tcp","client-fingerprint":"chrome","udp":true,"flow":"xtls-rprx-vision"}
+  - {"name":"🇧🇷 BR | 🟢 | vless | @NamiraConfigs | 50","type":"vless","server":"leviko-nl3087.shopingggg.ir","port":8443,"uuid":"5cddd303-5908-4838-b90f-edc5044ff969","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"nl20.zelviroi.org","flow":"xtls-rprx-vision","reality-opts":{"public-key":"ilbq6Njk7yI7eFVcESkLcZoO3XGoalnQpDXY1AjYekE","short-id":"d81829213f791f06"}}
 
 rule-providers:
   ir_domains:
@@ -48,19 +48,19 @@ proxy-groups:
     interval: 300
     tolerance: 50 
     proxies:
-      - '🇩🇪 DE | 🔴 | vless | @NamiraConfigs | 52'
+      - '🇧🇷 BR | 🟢 | vless | @NamiraConfigs | 50'
 
   - name: 📉 Fallback
     type: fallback
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies:
-      - '🇩🇪 DE | 🔴 | vless | @NamiraConfigs | 52'
+      - '🇧🇷 BR | 🟢 | vless | @NamiraConfigs | 50'
       
   - name: All-Proxies
     type: select
     proxies:
-      - '🇩🇪 DE | 🔴 | vless | @NamiraConfigs | 52'
+      - '🇧🇷 BR | 🟢 | vless | @NamiraConfigs | 50'
 
 rules:
   - IP-CIDR,127.0.0.1/32,DIRECT,no-resolve
