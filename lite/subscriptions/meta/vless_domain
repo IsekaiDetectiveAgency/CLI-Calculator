@@ -17,7 +17,7 @@ dns:
   nameserver: [8.8.4.4, 1.0.0.1, "https://1.0.0.1/dns-query"]
 
 proxies:
-  - {"name":"🇧🇷 BR | 🟢 | vless | @NamiraConfigs | 50","type":"vless","server":"leviko-nl3087.shopingggg.ir","port":8443,"uuid":"5cddd303-5908-4838-b90f-edc5044ff969","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"nl20.zelviroi.org","flow":"xtls-rprx-vision","reality-opts":{"public-key":"ilbq6Njk7yI7eFVcESkLcZoO3XGoalnQpDXY1AjYekE","short-id":"d81829213f791f06"}}
+  - {"name":"🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 50","type":"vless","server":"s.tu3pars.ir","port":42094,"uuid":"83915f41-d3ae-4ce3-b6be-314e2929e551","tls":true,"network":"xhttp","client-fingerprint":"chrome","udp":true,"servername":"www.goo.gl","reality-opts":{"public-key":"GqttiOGQoeAu67HpKMsQelc8lomE7YHJZN59rnUJIGM","short-id":"41bbaf93a5e9ee"}}
 
 rule-providers:
   ir_domains:
@@ -48,19 +48,19 @@ proxy-groups:
     interval: 300
     tolerance: 50 
     proxies:
-      - '🇧🇷 BR | 🟢 | vless | @NamiraConfigs | 50'
+      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 50'
 
   - name: 📉 Fallback
     type: fallback
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies:
-      - '🇧🇷 BR | 🟢 | vless | @NamiraConfigs | 50'
+      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 50'
       
   - name: All-Proxies
     type: select
     proxies:
-      - '🇧🇷 BR | 🟢 | vless | @NamiraConfigs | 50'
+      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 50'
 
 rules:
   - IP-CIDR,127.0.0.1/32,DIRECT,no-resolve

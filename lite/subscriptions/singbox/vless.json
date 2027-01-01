@@ -105,14 +105,14 @@
             "type": "selector",
             "outbounds": [
                 "URL-TEST",
-                "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 50"
+                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 50"
             ]
         },
         {
             "tag": "URL-TEST",
             "type": "urltest",
             "outbounds": [
-                "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 50"
+                "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 50"
             ],
             "url": "https://www.gstatic.com/generate_204",
             "interval": "3m",
@@ -135,27 +135,25 @@
             "type": "dns"
         },
         {
-            "tag": "🇺🇸 US | 🟢 | vless | @NamiraConfigs | 50",
+            "tag": "🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 50",
             "type": "vless",
-            "server": "188.114.99.137",
-            "server_port": 2083,
-            "uuid": "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f",
-            "flow": "",
+            "server": "s.tu3pars.ir",
+            "server_port": 42094,
+            "uuid": "83915f41-d3ae-4ce3-b6be-314e2929e551",
+            "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "site.check-looks.space",
+                "server_name": "www.goo.gl",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
                     "fingerprint": "chrome"
-                }
-            },
-            "transport": {
-                "type": "ws",
-                "path": "/?Telegram",
-                "headers": {
-                    "Host": "site.check-looks.space"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "GqttiOGQoeAu67HpKMsQelc8lomE7YHJZN59rnUJIGM",
+                    "short_id": "41bbaf93a5e9ee"
                 }
             }
         }
