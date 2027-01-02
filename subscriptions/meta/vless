@@ -17,10 +17,11 @@ dns:
   nameserver: [8.8.4.4, 1.0.0.1, "https://1.0.0.1/dns-query"]
 
 proxies:
-  - {"name":"🇪🇸 ES | 🟢 | vless | @NamiraConfigs | 48","type":"vless","server":"185.18.250.2","port":443,"uuid":"1058c340-5e14-45ff-bd10-ebd64a225be2","tls":true,"network":"ws","client-fingerprint":"chrome","udp":true,"ws-opts":{"path":"/","headers":{"Host":"worker3.nojisoj4574.workers.dev"}}}
-  - {"name":"🇫🇮 FI | 🟢 | vless | @NamiraConfigs | 47","type":"vless","server":"fi-outgress.cdn.msemse.ru","port":443,"uuid":"06285b43-b428-4512-9e49-715154406d4a","tls":true,"network":"tcp","client-fingerprint":"firefox","udp":true,"servername":"fi-outgress.cdn.msemse.ru","flow":"xtls-rprx-vision","reality-opts":{"public-key":"9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww","short-id":"56cf3d9448b626bf"}}
-  - {"name":"🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 49","type":"vless","server":"host.taghvimtime.ir","port":8443,"uuid":"501dd094-eb7e-4c52-9457-04333cc04744","tls":true,"network":"xhttp","client-fingerprint":"chrome","udp":true,"servername":"host.taghvimtime.ir"}
-  - {"name":"🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 50","type":"vless","server":"s.tu3pars.ir","port":42094,"uuid":"83915f41-d3ae-4ce3-b6be-314e2929e551","tls":true,"network":"xhttp","client-fingerprint":"chrome","udp":true,"servername":"www.goo.gl","reality-opts":{"public-key":"GqttiOGQoeAu67HpKMsQelc8lomE7YHJZN59rnUJIGM","short-id":"41bbaf93a5e9ee"}}
+  - {"name":"🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 46","type":"vless","server":"167.17.64.245","port":52014,"uuid":"652c1a22-1b2a-42f0-8b01-16de5ca99da3","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"cloudflare.com","flow":"xtls-rprx-vision","reality-opts":{"public-key":"JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s","short-id":"d4b7e8c1a9f2b3e5"}}
+  - {"name":"🇬🇧 GB | 🟢 | vless | @NamiraConfigs | 47","type":"vless","server":"172.99.190.240","port":52014,"uuid":"652c1a22-1b2a-42f0-8b01-16de5ca99da3","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"cloudflare.com","flow":"xtls-rprx-vision","reality-opts":{"public-key":"JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s","short-id":"d4b7e8c1a9f2b3e5"}}
+  - {"name":"🇫🇮 FI | 🟢 | vless | @NamiraConfigs | 48","type":"vless","server":"144.31.150.19","port":443,"uuid":"06285b43-b428-4512-9e49-715154406d4a","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"fi-outgress.cdn.msemse.ru","flow":"xtls-rprx-vision","reality-opts":{"public-key":"9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww","short-id":"56cf3d9448b626bf"}}
+  - {"name":"🇷🇴 RO | 🟢 | vless | @NamiraConfigs | 49","type":"vless","server":"194.242.46.101","port":443,"uuid":"06285b43-b428-4512-9e49-715154406d4a","tls":true,"network":"tcp","client-fingerprint":"firefox","udp":true,"servername":"buchacloud.msemse.ru","flow":"xtls-rprx-vision","reality-opts":{"public-key":"O9yxLy77NJhH6PTE3WpGepSfyHFrZ2lodsQ4hgJ6mWE","short-id":"15a718e184b318cd"}}
+  - {"name":"🇺🇦 UA | 🟢 | vless | @NamiraConfigs | 50","type":"vless","server":"217.12.210.29","port":443,"uuid":"ea536de8-b654-44f4-b5f4-64f21d4c74a4","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"www.cloudflare.com","flow":"xtls-rprx-vision","reality-opts":{"public-key":"J9jGr8C3jYAzAhv1gdV_W5TVwgSKvIJxJYhzNqG4c0I","short-id":"7c6ddbd9d5a814ad"}}
 
 rule-providers:
   ir_domains:
@@ -51,28 +52,31 @@ proxy-groups:
     interval: 300
     tolerance: 50 
     proxies:
-      - '🇪🇸 ES | 🟢 | vless | @NamiraConfigs | 48'
-      - '🇫🇮 FI | 🟢 | vless | @NamiraConfigs | 47'
-      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 49'
-      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 50'
+      - '🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 46'
+      - '🇬🇧 GB | 🟢 | vless | @NamiraConfigs | 47'
+      - '🇫🇮 FI | 🟢 | vless | @NamiraConfigs | 48'
+      - '🇷🇴 RO | 🟢 | vless | @NamiraConfigs | 49'
+      - '🇺🇦 UA | 🟢 | vless | @NamiraConfigs | 50'
 
   - name: 📉 Fallback
     type: fallback
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies:
-      - '🇪🇸 ES | 🟢 | vless | @NamiraConfigs | 48'
-      - '🇫🇮 FI | 🟢 | vless | @NamiraConfigs | 47'
-      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 49'
-      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 50'
+      - '🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 46'
+      - '🇬🇧 GB | 🟢 | vless | @NamiraConfigs | 47'
+      - '🇫🇮 FI | 🟢 | vless | @NamiraConfigs | 48'
+      - '🇷🇴 RO | 🟢 | vless | @NamiraConfigs | 49'
+      - '🇺🇦 UA | 🟢 | vless | @NamiraConfigs | 50'
       
   - name: All-Proxies
     type: select
     proxies:
-      - '🇪🇸 ES | 🟢 | vless | @NamiraConfigs | 48'
-      - '🇫🇮 FI | 🟢 | vless | @NamiraConfigs | 47'
-      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 49'
-      - '🇩🇪 DE | 🟢 | vless | @NamiraConfigs | 50'
+      - '🇫🇷 FR | 🟢 | vless | @NamiraConfigs | 46'
+      - '🇬🇧 GB | 🟢 | vless | @NamiraConfigs | 47'
+      - '🇫🇮 FI | 🟢 | vless | @NamiraConfigs | 48'
+      - '🇷🇴 RO | 🟢 | vless | @NamiraConfigs | 49'
+      - '🇺🇦 UA | 🟢 | vless | @NamiraConfigs | 50'
 
 rules:
   - IP-CIDR,127.0.0.1/32,DIRECT,no-resolve
